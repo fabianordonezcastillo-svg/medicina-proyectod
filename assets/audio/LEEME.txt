@@ -1,0 +1,17 @@
+AUDIOS DEL PROYECTO: DENGUE EN PIURA
+====================================
+
+Archivos:
+- podcast-dengue-piura.mp3      (1:35)
+- entrevista-signos-alarma.mp3  (1:16)
+
+Son narraciones educativas elaboradas por el equipo con voz sintetizada
+(Microsoft Sabina, español latinoamericano). No son grabaciones oficiales de la
+OPS/OMS, los CDC ni el MINSA.
+
+Los guiones se basan en información pública de:
+- OPS/OMS. Dengue. https://www.paho.org/es/temas/dengue
+- CDC. Dengue: prevención. https://www.cdc.gov/dengue/es/prevention/como-prevenir-el-dengue.html
+- CDC Perú / MINSA. Sala situacional de dengue. https://www.dge.gob.pe/sala-situacional-dengue
+
+Créditos completos: ../CREDITOS.md

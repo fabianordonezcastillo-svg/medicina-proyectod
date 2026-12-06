@@ -1,0 +1,16 @@
+VIDEOS DEL PROYECTO: DENGUE EN PIURA
+====================================
+
+Los videos NO se almacenan en esta carpeta. Se incrustan desde el canal oficial
+de la Organización Panamericana de la Salud (OPS/OMS) en YouTube:
+
+1. Signos de alarma del dengue
+   https://www.youtube.com/watch?v=He0c0RG-NI0
+
+2. Dengue: cuidados en casa
+   https://www.youtube.com/watch?v=LshC0Ey24AY
+
+No descargues ni rehostees estos videos: se enlazan desde la fuente oficial.
+Si un video no carga, usa los enlaces anteriores.
+
+Créditos completos: ../CREDITOS.md

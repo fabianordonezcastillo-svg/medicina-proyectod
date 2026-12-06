@@ -1,0 +1,5410 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light">
+  <title>Dengue en Piura | Medicina Humana · Recursos Digitales</title>
+  <meta name="description" content="Recursos educativos sobre dengue en Piura: prevención de criaderos, signos de alarma, videos oficiales de la OPS/OMS, audio, infografías y PDF de acceso libre.">
+  <meta name="theme-color" content="#0E7490">
+  <meta name="author" content="Equipo de Medicina Humana · Unidad II">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_PE">
+  <meta property="og:title" content="Dengue en Piura | Medicina Humana">
+  <meta property="og:description" content="Prevención del dengue en Piura: criaderos, signos de alarma, videos oficiales, audio, infografías y descargas de acceso libre.">
+  <meta property="og:image" content="assets/img/og-dengue.jpg">
+
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+
+  <!-- Tipografías (con fallback a fuentes del sistema) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Sora:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+  <style>
+/* =========================================================
+   Medicina Humana · Recursos Digitales — Unidad II
+   Hoja de estilos principal
+   ========================================================= */
+
+/* ---------- 1. Tokens de diseño ---------- */
+:root {
+  --ink: #0b2b33;
+  --ink-soft: #2b4b55;
+  --muted: #5b7280;
+  --primary: #0e7490;
+  --primary-dark: #0b4f6c;
+  --primary-light: #0891b2;
+  --cyan: #22d3ee;
+  --accent: #f97362;
+  --mint: #e6f7f6;
+  --mint-2: #cdeeed;
+  --bg: #f7fafb;
+  --surface: #ffffff;
+  --line: #dfe9ec;
+  --line-soft: #edf4f5;
+  --danger: #c2412d;
+  --success: #0f766e;
+
+  --radius-sm: 12px;
+  --radius: 20px;
+  --radius-lg: 28px;
+
+  --shadow-sm: 0 2px 10px rgba(11, 43, 51, 0.05);
+  --shadow-md: 0 18px 44px -22px rgba(11, 43, 51, 0.35);
+  --shadow-lg: 0 30px 70px -30px rgba(11, 43, 51, 0.45);
+
+  --font-body: "Manrope", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font-head: "Sora", "Manrope", "Segoe UI", system-ui, sans-serif;
+
+  --header-h: 78px;
+  --container: 1180px;
+}
+
+/* ---------- 2. Reset y base ---------- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: calc(var(--header-h) + 18px);
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.6;
+  color: var(--ink);
+  background: var(--bg);
+  -webkit-font-smoothing: antialiased;
+}
+
+body.no-scroll {
+  overflow: hidden;
+}
+
+img,
+svg,
+video,
+audio,
+iframe {
+  max-width: 100%;
+}
+
+img,
+video {
+  display: block;
+  height: auto;
+}
+
+a {
+  color: var(--primary);
+  text-decoration: none;
+}
+
+a:hover {
+  color: var(--primary-dark);
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-head);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  margin: 0;
+  color: var(--ink);
+}
+
+p {
+  margin: 0;
+}
+
+ul {
+  margin: 0;
+  padding: 0;
+}
+
+code {
+  font-family: "Cascadia Code", "Consolas", monospace;
+  font-size: 0.88em;
+  background: rgba(14, 116, 144, 0.09);
+  color: var(--primary-dark);
+  border-radius: 5px;
+  padding: 1px 5px;
+}
+
+::selection {
+  background: rgba(34, 211, 238, 0.35);
+  color: var(--ink);
+}
+
+:focus-visible {
+  outline: 3px solid rgba(14, 116, 144, 0.5);
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+
+.sprite {
+  position: absolute;
+  width: 0;
+  height: 0;
+  overflow: hidden;
+}
+
+.icon {
+  width: 1.2em;
+  height: 1.2em;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  flex-shrink: 0;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.skip-link {
+  position: fixed;
+  top: 12px;
+  left: 12px;
+  z-index: 500;
+  transform: translateY(-160%);
+  background: var(--ink);
+  color: #fff;
+  padding: 10px 16px;
+  border-radius: 10px;
+  font-weight: 700;
+  font-size: 0.9rem;
+  transition: transform 0.2s ease;
+}
+
+.skip-link:focus {
+  transform: translateY(0);
+  color: #fff;
+}
+
+.container {
+  width: min(100% - 40px, var(--container));
+  margin-inline: auto;
+}
+
+/* ---------- 3. Utilidades ---------- */
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.74rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--primary);
+  margin: 0;
+}
+
+.eyebrow-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 0 0 4px rgba(249, 115, 98, 0.16);
+  flex-shrink: 0;
+}
+
+.eyebrow--light {
+  color: #a5f3fc;
+}
+
+.lead {
+  color: var(--muted);
+  font-size: 1.02rem;
+  line-height: 1.75;
+  max-width: 62ch;
+  margin-top: 0.9rem;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 13px 22px;
+  border-radius: 999px;
+  border: 1px solid transparent;
+  font-family: var(--font-body);
+  font-weight: 800;
+  font-size: 0.92rem;
+  line-height: 1;
+  white-space: nowrap;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, background 0.2s ease,
+    border-color 0.2s ease, color 0.2s ease;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+}
+
+.btn:active {
+  transform: translateY(0);
+}
+
+.btn-primary {
+  background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+  color: #fff;
+  box-shadow: 0 14px 28px -14px rgba(14, 116, 144, 0.85);
+}
+
+.btn-primary:hover {
+  color: #fff;
+  box-shadow: 0 18px 34px -14px rgba(14, 116, 144, 0.95);
+  filter: brightness(1.04);
+}
+
+.btn-ghost {
+  background: var(--surface);
+  border-color: var(--line);
+  color: var(--ink);
+  box-shadow: var(--shadow-sm);
+}
+
+.btn-ghost:hover {
+  color: var(--primary);
+  border-color: var(--primary);
+}
+
+.btn-soft {
+  background: var(--mint);
+  color: var(--primary-dark);
+  border-color: var(--mint-2);
+}
+
+.btn-soft:hover {
+  color: var(--primary-dark);
+  background: var(--mint-2);
+}
+
+.btn-sm {
+  padding: 10px 16px;
+  font-size: 0.83rem;
+}
+
+.btn-block {
+  width: 100%;
+}
+
+.note {
+  display: flex;
+  align-items: flex-start;
+  gap: 11px;
+  margin-top: 22px;
+  padding: 15px 18px;
+  border-radius: 16px;
+  background: var(--mint);
+  border: 1px solid var(--mint-2);
+  color: var(--ink-soft);
+  font-size: 0.88rem;
+  line-height: 1.6;
+}
+
+.note .icon {
+  width: 19px;
+  height: 19px;
+  color: var(--primary);
+  margin-top: 1px;
+}
+
+.note--small {
+  margin-top: 14px;
+  padding: 11px 13px;
+  font-size: 0.78rem;
+  border-radius: 12px;
+}
+
+.chip {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 9px 16px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  color: var(--ink-soft);
+  font-size: 0.83rem;
+  font-weight: 700;
+  line-height: 1;
+  transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.chip:hover {
+  border-color: var(--primary);
+  color: var(--primary);
+}
+
+.chip.is-active {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: #fff;
+}
+
+.chip--sm {
+  padding: 7px 12px;
+  font-size: 0.76rem;
+  white-space: nowrap;
+}
+
+.filter-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.tag {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  line-height: 1.4;
+}
+
+.tag--teal {
+  background: #d9f2f3;
+  color: #0b5f70;
+}
+
+.tag--indigo {
+  background: #e3e4fb;
+  color: #3b3aa8;
+}
+
+.tag--rose {
+  background: #fce4ef;
+  color: #a31d5c;
+}
+
+.tag--green {
+  background: #dcf5e4;
+  color: #17663a;
+}
+
+.tag--coral {
+  background: #ffe4d6;
+  color: #a83a12;
+}
+
+.tag--sky {
+  background: #dff1fb;
+  color: #075985;
+}
+
+/* ---------- 4. Header ---------- */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(255, 255, 255, 0.96);
+  border-bottom: 1px solid transparent;
+  transition: box-shadow 0.25s ease, border-color 0.25s ease,
+    background 0.25s ease;
+}
+
+.site-header.is-scrolled {
+  border-bottom-color: var(--line);
+  box-shadow: 0 8px 30px -20px rgba(11, 43, 51, 0.4);
+  background: rgba(255, 255, 255, 0.94);
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  height: var(--header-h);
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 11px;
+  color: var(--ink);
+  flex-shrink: 0;
+}
+
+.brand:hover {
+  color: var(--ink);
+}
+
+.brand img {
+  border-radius: 13px;
+  box-shadow: 0 8px 18px -10px rgba(14, 116, 144, 0.8);
+}
+
+.brand-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.2;
+}
+
+.brand-text strong {
+  font-family: var(--font-head);
+  font-size: 1.02rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.brand-text small {
+  font-size: 0.66rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  color: var(--muted);
+  text-transform: uppercase;
+}
+
+.site-nav {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.nav-list {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  list-style: none;
+}
+
+.nav-list a {
+  position: relative;
+  display: inline-block;
+  padding: 10px 11px;
+  border-radius: 10px;
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--ink-soft);
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.nav-list a:hover {
+  background: var(--mint);
+  color: var(--primary-dark);
+}
+
+.nav-list a.is-active {
+  color: var(--primary);
+}
+
+.nav-list a.is-active::after {
+  content: "";
+  position: absolute;
+  left: 11px;
+  right: 11px;
+  bottom: 3px;
+  height: 2px;
+  border-radius: 2px;
+  background: var(--primary);
+}
+
+.nav-cta {
+  margin-left: 6px;
+}
+
+.nav-toggle {
+  display: none;
+  width: 46px;
+  height: 46px;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 13px;
+  background: var(--surface);
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+}
+
+.nav-toggle span {
+  display: block;
+  width: 20px;
+  height: 2px;
+  border-radius: 2px;
+  background: var(--ink);
+  transition: transform 0.25s ease, opacity 0.25s ease;
+}
+
+.site-header.nav-open .nav-toggle span:nth-child(1) {
+  transform: translateY(7px) rotate(45deg);
+}
+
+.site-header.nav-open .nav-toggle span:nth-child(2) {
+  opacity: 0;
+}
+
+.site-header.nav-open .nav-toggle span:nth-child(3) {
+  transform: translateY(-7px) rotate(-45deg);
+}
+
+.scroll-progress {
+  height: 2px;
+  background: transparent;
+  overflow: hidden;
+}
+
+.scroll-progress span {
+  display: block;
+  height: 100%;
+  width: 0;
+  background: linear-gradient(90deg, var(--primary), var(--cyan));
+  transition: width 0.1s linear;
+}
+
+/* ---------- 5. Hero ---------- */
+.hero {
+  position: relative;
+  overflow: hidden;
+  padding: clamp(44px, 6.5vw, 84px) 0 clamp(40px, 5vw, 64px);
+  background: linear-gradient(180deg, #eefafa 0%, #f7fafb 72%, #f7fafb 100%);
+}
+
+.hero-glow {
+  position: absolute;
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.hero-glow--one {
+  width: 560px;
+  height: 560px;
+  top: -240px;
+  right: -100px;
+  background: radial-gradient(circle, rgba(34, 211, 238, 0.26), rgba(34, 211, 238, 0) 68%);
+}
+
+.hero-glow--two {
+  width: 420px;
+  height: 420px;
+  bottom: -180px;
+  left: -140px;
+  background: radial-gradient(circle, rgba(249, 115, 98, 0.16), rgba(249, 115, 98, 0) 68%);
+}
+
+.hero-grid {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1.06fr 0.94fr;
+  align-items: center;
+  gap: clamp(24px, 4vw, 56px);
+}
+
+.hero-copy h1 {
+  margin: 0.8rem 0 1.1rem;
+  font-size: clamp(2.35rem, 5.1vw, 3.85rem);
+  line-height: 1.04;
+  letter-spacing: -0.035em;
+}
+
+.highlight {
+  position: relative;
+  z-index: 0;
+  display: inline;
+  color: var(--primary);
+}
+
+.highlight::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  left: -2px;
+  right: -2px;
+  bottom: 0.04em;
+  height: 0.22em;
+  border-radius: 4px;
+  background: linear-gradient(90deg, rgba(34, 211, 238, 0.42), rgba(34, 211, 238, 0.08));
+}
+
+.hero-copy .lead strong {
+  color: var(--ink);
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 1.8rem;
+}
+
+.hero-micro {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 22px;
+  margin-top: 1.5rem;
+  list-style: none;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.hero-micro li {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.hero-micro .icon {
+  width: 17px;
+  height: 17px;
+  color: var(--primary);
+}
+
+.hero-art {
+  position: relative;
+  display: flex;
+  justify-content: center;
+}
+
+.hero-art img {
+  width: min(100%, 520px);
+  animation: float 9s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-14px);
+  }
+}
+
+.stats-bar {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  margin-top: clamp(30px, 4.5vw, 54px);
+  padding: 24px 28px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-md);
+}
+
+.stat {
+  padding: 4px 18px;
+}
+
+.stat + .stat {
+  border-left: 1px solid var(--line);
+}
+
+.stat strong {
+  display: block;
+  font-family: var(--font-head);
+  font-size: clamp(1.6rem, 2.6vw, 2.1rem);
+  font-weight: 700;
+  color: var(--primary);
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+}
+
+.stat span {
+  display: block;
+  margin-top: 4px;
+  font-size: 0.8rem;
+  color: var(--muted);
+  line-height: 1.4;
+}
+
+/* ---------- 6. Secciones ---------- */
+.section {
+  padding: clamp(64px, 8.5vw, 104px) 0;
+}
+
+.section--tint {
+  background: linear-gradient(180deg, #f1f8f9 0%, #eef7f8 100%);
+  border-top: 1px solid var(--line-soft);
+  border-bottom: 1px solid var(--line-soft);
+}
+
+.section-head {
+  max-width: 760px;
+  margin-bottom: clamp(28px, 4vw, 42px);
+}
+
+.section-head h2 {
+  margin: 0.65rem 0 0;
+  font-size: clamp(1.85rem, 3.3vw, 2.6rem);
+  letter-spacing: -0.03em;
+}
+
+/* ---------- 7. Galería ---------- */
+.filter-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 24px;
+}
+
+.filter-count {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--muted);
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.gallery-item {
+  margin: 0;
+  min-width: 0;
+}
+
+.gallery-item.is-hidden {
+  display: none;
+}
+
+.gallery-btn {
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  padding: 0;
+  border: 0;
+  border-radius: var(--radius);
+  overflow: hidden;
+  background: var(--ink);
+  cursor: zoom-in;
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.gallery-btn:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-lg);
+}
+
+.gallery-btn img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.7s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+.gallery-btn:hover img {
+  transform: scale(1.06);
+}
+
+.gallery-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: flex-start;
+  gap: 5px;
+  padding: 20px;
+  text-align: left;
+  color: #fff;
+  background: linear-gradient(180deg, rgba(4, 26, 32, 0) 38%, rgba(4, 26, 32, 0.82) 100%);
+}
+
+.gallery-tag {
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #a5f3fc;
+}
+
+.gallery-title {
+  font-family: var(--font-head);
+  font-size: 1.02rem;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.gallery-zoom {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 8px;
+  padding: 5px 11px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.2);
+  font-size: 0.74rem;
+  font-weight: 700;
+  opacity: 0;
+  transform: translateY(6px);
+  transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.gallery-btn:hover .gallery-zoom,
+.gallery-btn:focus-visible .gallery-zoom {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* ---------- 8. Videos ---------- */
+.video-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.65fr) minmax(0, 1fr);
+  gap: 24px;
+  align-items: start;
+}
+
+.video-feature {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+}
+
+.video-frame {
+  background: #041a20;
+}
+
+.video-frame video {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: contain;
+  background: #041a20;
+}
+
+.video-frame iframe {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: 0;
+  background: #041a20;
+}
+
+.video-meta {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 18px;
+  padding: 20px 24px 24px;
+}
+
+.video-kicker {
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 5px;
+}
+
+.video-meta h3 {
+  font-size: 1.18rem;
+  margin-bottom: 6px;
+}
+
+.video-meta p {
+  font-size: 0.88rem;
+  color: var(--muted);
+  line-height: 1.6;
+  max-width: 52ch;
+}
+
+.video-playlist {
+  padding: 18px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+}
+
+.playlist-title {
+  font-size: 0.76rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 12px;
+}
+
+.video-card {
+  display: flex;
+  gap: 12px;
+  width: 100%;
+  padding: 9px;
+  margin-bottom: 8px;
+  border: 1px solid transparent;
+  border-radius: 15px;
+  background: transparent;
+  text-align: left;
+  transition: background 0.2s ease, border-color 0.2s ease;
+}
+
+.video-card:hover {
+  background: var(--mint);
+}
+
+.video-card.is-active {
+  background: var(--mint);
+  border-color: var(--mint-2);
+}
+
+.video-thumb {
+  position: relative;
+  flex-shrink: 0;
+  width: 128px;
+  aspect-ratio: 16 / 9;
+  border-radius: 10px;
+  overflow: hidden;
+  background: var(--ink);
+}
+
+.video-thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.video-play {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  color: #fff;
+  background: rgba(4, 26, 32, 0.3);
+}
+
+.video-play .icon {
+  width: 26px;
+  height: 26px;
+}
+
+.video-card-body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-width: 0;
+}
+
+.video-card-title {
+  font-size: 0.85rem;
+  font-weight: 700;
+  line-height: 1.35;
+  color: var(--ink);
+}
+
+.video-card-meta {
+  margin-top: 4px;
+  font-size: 0.73rem;
+  color: var(--muted);
+}
+
+/* ---------- 9. Audio ---------- */
+.audio-layout {
+  display: grid;
+  grid-template-columns: 300px minmax(0, 1fr);
+  gap: clamp(24px, 4vw, 40px);
+  align-items: start;
+}
+
+.audio-cover {
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+  background: var(--ink);
+}
+
+.audio-cover img {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+}
+
+.audio-panel {
+  padding: clamp(20px, 3vw, 30px);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+}
+
+.audio-visual {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  height: 44px;
+  margin-bottom: 18px;
+}
+
+.audio-visual span {
+  flex: 1;
+  max-width: 7px;
+  height: 24%;
+  border-radius: 4px;
+  background: linear-gradient(180deg, var(--cyan), var(--primary));
+  opacity: 0.3;
+  transform-origin: center;
+}
+
+.audio-visual span:nth-child(3n) {
+  height: 62%;
+}
+.audio-visual span:nth-child(3n + 1) {
+  height: 40%;
+}
+.audio-visual span:nth-child(4n) {
+  height: 88%;
+}
+.audio-visual span:nth-child(5n) {
+  height: 52%;
+}
+
+.audio-visual.is-playing span {
+  animation: equalize 0.9s ease-in-out infinite alternate;
+}
+
+.audio-visual.is-playing span:nth-child(2n) {
+  animation-duration: 0.65s;
+}
+.audio-visual.is-playing span:nth-child(3n) {
+  animation-duration: 1.15s;
+}
+.audio-visual.is-playing span:nth-child(5n) {
+  animation-duration: 0.8s;
+}
+
+@keyframes equalize {
+  from {
+    transform: scaleY(0.35);
+    opacity: 0.45;
+  }
+  to {
+    transform: scaleY(1);
+    opacity: 0.95;
+  }
+}
+
+.audio-kicker {
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.audio-panel h3 {
+  margin: 6px 0 6px;
+  font-size: clamp(1.4rem, 2.4vw, 1.85rem);
+}
+
+.audio-desc {
+  color: var(--muted);
+  font-size: 0.9rem;
+  line-height: 1.65;
+  max-width: 60ch;
+}
+
+#audio-player {
+  width: 100%;
+  margin: 18px 0 4px;
+  accent-color: var(--primary);
+}
+
+audio::-webkit-media-controls-panel {
+  background: var(--mint);
+}
+
+.transcript {
+  margin-top: 14px;
+  padding-top: 14px;
+  border-top: 1px solid var(--line-soft);
+}
+
+.transcript summary {
+  cursor: pointer;
+  font-size: 0.85rem;
+  font-weight: 800;
+  color: var(--primary);
+  list-style: none;
+}
+
+.transcript summary::-webkit-details-marker {
+  display: none;
+}
+
+.transcript summary::before {
+  content: "+";
+  display: inline-block;
+  width: 18px;
+  font-size: 1rem;
+}
+
+.transcript[open] summary::before {
+  content: "−";
+}
+
+.transcript p {
+  margin-top: 10px;
+  font-size: 0.87rem;
+  line-height: 1.7;
+  color: var(--ink-soft);
+}
+
+.transcript p strong {
+  color: var(--primary-dark);
+}
+
+.audio-playlist {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.audio-track {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 12px;
+  border: 1px solid var(--line-soft);
+  border-radius: 13px;
+  background: #fbfdfd;
+  text-align: left;
+  transition: border-color 0.2s ease, background 0.2s ease;
+}
+
+.audio-track:hover {
+  border-color: var(--primary);
+}
+
+.audio-track.is-active {
+  background: var(--mint);
+  border-color: var(--mint-2);
+}
+
+.track-eq {
+  display: flex;
+  align-items: flex-end;
+  gap: 3px;
+  height: 20px;
+  flex-shrink: 0;
+}
+
+.track-eq i {
+  width: 3px;
+  height: 30%;
+  border-radius: 2px;
+  background: var(--primary);
+}
+
+.track-eq i:nth-child(2) {
+  height: 80%;
+}
+.track-eq i:nth-child(3) {
+  height: 50%;
+}
+
+.audio-track.is-playing .track-eq i {
+  animation: equalize 0.8s ease-in-out infinite alternate;
+}
+
+.audio-track.is-playing .track-eq i:nth-child(2) {
+  animation-duration: 0.55s;
+}
+
+.track-body {
+  min-width: 0;
+}
+
+.track-body strong {
+  display: block;
+  font-size: 0.83rem;
+  color: var(--ink);
+  line-height: 1.3;
+}
+
+.track-body small {
+  display: block;
+  margin-top: 2px;
+  font-size: 0.72rem;
+  color: var(--muted);
+}
+
+/* ---------- 10. Chat ---------- */
+.chat-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 0.78fr) minmax(0, 1.22fr);
+  gap: clamp(24px, 4vw, 40px);
+  align-items: start;
+}
+
+.chat-aside {
+  position: sticky;
+  top: calc(var(--header-h) + 24px);
+}
+
+.chat-aside h3 {
+  font-size: 1.35rem;
+  margin-bottom: 6px;
+}
+
+.chat-aside > p {
+  font-size: 0.88rem;
+  color: var(--muted);
+  margin-bottom: 18px;
+}
+
+.topic-list {
+  display: grid;
+  gap: 8px;
+}
+
+.topic-btn {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 11px 13px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--surface);
+  text-align: left;
+  transition: border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.topic-btn:hover {
+  border-color: var(--primary);
+  transform: translateX(4px);
+  box-shadow: var(--shadow-sm);
+}
+
+.topic-icon {
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 11px;
+  background: var(--mint);
+  color: var(--primary);
+  flex-shrink: 0;
+}
+
+.topic-icon .icon {
+  width: 19px;
+  height: 19px;
+}
+
+.topic-btn strong {
+  display: block;
+  font-size: 0.87rem;
+  line-height: 1.3;
+}
+
+.topic-btn small {
+  display: block;
+  font-size: 0.75rem;
+  color: var(--muted);
+}
+
+.chat-disclaimer {
+  display: flex;
+  gap: 9px;
+  margin-top: 18px;
+  padding: 13px 14px;
+  border-radius: 14px;
+  background: #fff4f1;
+  border: 1px solid #fad9d2;
+  color: #8a3a2e;
+  font-size: 0.8rem;
+  line-height: 1.55;
+}
+
+.chat-disclaimer .icon {
+  width: 18px;
+  height: 18px;
+  margin-top: 1px;
+  color: var(--accent);
+}
+
+.chat-card {
+  display: flex;
+  flex-direction: column;
+  height: 640px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
+}
+
+.chat-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 15px 18px;
+  background: linear-gradient(135deg, var(--primary-dark), var(--primary) 55%, var(--primary-light));
+  color: #fff;
+}
+
+.chat-header img {
+  border-radius: 50%;
+  border: 2px solid rgba(255, 255, 255, 0.35);
+  flex-shrink: 0;
+}
+
+.chat-identity {
+  min-width: 0;
+}
+
+.chat-identity strong {
+  display: block;
+  font-size: 0.95rem;
+  line-height: 1.3;
+}
+
+.chat-status {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.74rem;
+  color: rgba(255, 255, 255, 0.82);
+}
+
+.status-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #4ade80;
+  box-shadow: 0 0 0 3px rgba(74, 222, 128, 0.22);
+}
+
+.icon-btn {
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  margin-left: auto;
+  padding: 0;
+  border: 0;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.14);
+  color: #fff;
+  transition: background 0.2s ease;
+  flex-shrink: 0;
+}
+
+.icon-btn:hover {
+  background: rgba(255, 255, 255, 0.26);
+}
+
+.icon-btn .icon {
+  width: 18px;
+  height: 18px;
+}
+
+.chat-messages {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 20px;
+  overflow-y: auto;
+  background: #f6fbfc;
+  scrollbar-width: thin;
+  scrollbar-color: var(--mint-2) transparent;
+}
+
+.chat-messages::-webkit-scrollbar {
+  width: 7px;
+}
+
+.chat-messages::-webkit-scrollbar-thumb {
+  background: var(--mint-2);
+  border-radius: 10px;
+}
+
+.msg {
+  display: flex;
+  gap: 8px;
+  align-items: flex-end;
+  max-width: 100%;
+  animation: msg-in 0.3s ease both;
+}
+
+@keyframes msg-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.msg--user {
+  justify-content: flex-end;
+}
+
+.msg-avatar {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  background: var(--mint);
+}
+
+.msg-bubble {
+  max-width: 78%;
+  padding: 10px 14px;
+  border-radius: 16px;
+  border-bottom-left-radius: 5px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  font-size: 0.89rem;
+  line-height: 1.6;
+  color: var(--ink-soft);
+  box-shadow: var(--shadow-sm);
+  overflow-wrap: anywhere;
+  white-space: pre-line;
+}
+
+.msg--user .msg-bubble {
+  background: linear-gradient(135deg, var(--primary), var(--primary-light));
+  border-color: transparent;
+  border-radius: 16px;
+  border-bottom-right-radius: 5px;
+  color: #fff;
+}
+
+.msg-time {
+  display: block;
+  margin-top: 4px;
+  font-size: 0.66rem;
+  opacity: 0.55;
+  text-align: right;
+}
+
+.msg--bot .msg-time {
+  text-align: left;
+}
+
+.typing {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 13px 16px;
+}
+
+.typing i {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--muted);
+  animation: typing 1.1s ease-in-out infinite;
+}
+
+.typing i:nth-child(2) {
+  animation-delay: 0.15s;
+}
+.typing i:nth-child(3) {
+  animation-delay: 0.3s;
+}
+
+@keyframes typing {
+  0%,
+  60%,
+  100% {
+    transform: translateY(0);
+    opacity: 0.4;
+  }
+  30% {
+    transform: translateY(-4px);
+    opacity: 1;
+  }
+}
+
+.chat-quick {
+  display: flex;
+  gap: 8px;
+  padding: 10px 16px;
+  overflow-x: auto;
+  background: #f6fbfc;
+  border-top: 1px solid var(--line-soft);
+  scrollbar-width: none;
+}
+
+.chat-quick::-webkit-scrollbar {
+  display: none;
+}
+
+.chat-form {
+  display: flex;
+  align-items: flex-end;
+  gap: 10px;
+  padding: 13px 16px;
+  background: var(--surface);
+  border-top: 1px solid var(--line);
+}
+
+.chat-form textarea {
+  flex: 1;
+  min-height: 46px;
+  max-height: 120px;
+  padding: 12px 14px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: #fbfdfd;
+  resize: none;
+  font-size: 0.9rem;
+  line-height: 1.45;
+}
+
+.chat-form textarea:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(14, 116, 144, 0.14);
+}
+
+.chat-send {
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  padding: 0;
+  border: 0;
+  border-radius: 14px;
+  background: var(--primary);
+  color: #fff;
+  transition: background 0.2s ease, transform 0.2s ease;
+  flex-shrink: 0;
+}
+
+.chat-send:hover {
+  background: var(--primary-dark);
+  transform: translateY(-1px);
+}
+
+.chat-send .icon {
+  width: 19px;
+  height: 19px;
+}
+
+/* ---------- 11. Foro ---------- */
+.forum-layout {
+  display: grid;
+  grid-template-columns: 350px minmax(0, 1fr);
+  gap: clamp(24px, 4vw, 36px);
+  align-items: start;
+}
+
+.forum-composer {
+  position: sticky;
+  top: calc(var(--header-h) + 24px);
+  padding: 24px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+}
+
+.forum-composer h3 {
+  font-size: 1.25rem;
+  margin-bottom: 6px;
+}
+
+.field {
+  margin-bottom: 14px;
+}
+
+.field label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 0.8rem;
+  font-weight: 800;
+  color: var(--ink-soft);
+}
+
+.field input,
+.field select,
+.field textarea {
+  width: 100%;
+  padding: 11px 13px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: #fbfdfd;
+  font-size: 0.88rem;
+  line-height: 1.45;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.field textarea {
+  resize: vertical;
+  min-height: 96px;
+}
+
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 0 3px rgba(14, 116, 144, 0.14);
+}
+
+.field-counter {
+  margin-top: 4px;
+  text-align: right;
+  font-size: 0.72rem;
+  color: var(--muted);
+}
+
+.form-feedback {
+  min-height: 1.2em;
+  margin-top: 10px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--success);
+}
+
+.form-feedback.is-error {
+  color: var(--danger);
+}
+
+.forum-feed {
+  min-width: 0;
+}
+
+.forum-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+
+.sort-control select {
+  padding: 9px 12px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--surface);
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+.forum-posts {
+  display: grid;
+  gap: 16px;
+}
+
+.post {
+  padding: 20px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-sm);
+}
+
+.post-head {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+}
+
+.avatar {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--primary), var(--primary-light));
+  color: #fff;
+  font-size: 0.8rem;
+  font-weight: 800;
+  flex-shrink: 0;
+}
+
+.avatar--alt-1 {
+  background: linear-gradient(135deg, #4338ca, #818cf8);
+}
+.avatar--alt-2 {
+  background: linear-gradient(135deg, #be185d, #f472b6);
+}
+.avatar--alt-3 {
+  background: linear-gradient(135deg, #b45309, #fbbf24);
+}
+
+.post-meta {
+  min-width: 0;
+}
+
+.post-meta strong {
+  display: block;
+  font-size: 0.9rem;
+  line-height: 1.3;
+}
+
+.post-meta small {
+  display: block;
+  font-size: 0.73rem;
+  color: var(--muted);
+}
+
+.post .tag {
+  margin-left: auto;
+  flex-shrink: 0;
+}
+
+.post-text {
+  margin: 13px 0 0;
+  font-size: 0.92rem;
+  line-height: 1.65;
+  color: var(--ink-soft);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.post-actions {
+  display: flex;
+  gap: 6px;
+  margin-top: 12px;
+  padding-top: 11px;
+  border-top: 1px solid var(--line-soft);
+}
+
+.action-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 10px;
+  border: 0;
+  border-radius: 9px;
+  background: transparent;
+  color: var(--muted);
+  font-size: 0.78rem;
+  font-weight: 700;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.action-btn:hover {
+  background: var(--mint);
+  color: var(--primary);
+}
+
+.action-btn.is-liked {
+  color: var(--accent);
+}
+
+.action-btn .icon {
+  width: 16px;
+  height: 16px;
+}
+
+.replies {
+  display: grid;
+  gap: 9px;
+  margin-top: 12px;
+  padding-left: 13px;
+  border-left: 3px solid var(--mint-2);
+}
+
+.reply {
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: #f7fbfc;
+}
+
+.reply-head {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  margin-bottom: 3px;
+}
+
+.reply-head strong {
+  font-size: 0.8rem;
+}
+
+.reply-head small {
+  font-size: 0.7rem;
+  color: var(--muted);
+}
+
+.reply p {
+  font-size: 0.85rem;
+  line-height: 1.55;
+  color: var(--ink-soft);
+  overflow-wrap: anywhere;
+}
+
+.reply-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr auto;
+  gap: 8px;
+  margin-top: 11px;
+}
+
+.reply-form[hidden] {
+  display: none;
+}
+
+.reply-form input,
+.reply-form textarea {
+  padding: 8px 10px;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  background: var(--surface);
+  font-size: 0.8rem;
+}
+
+.reply-form textarea {
+  resize: none;
+  min-height: 36px;
+  max-height: 90px;
+}
+
+.reply-form input:focus,
+.reply-form textarea:focus {
+  outline: none;
+  border-color: var(--primary);
+}
+
+.reply-form button {
+  padding: 8px 13px;
+  border: 0;
+  border-radius: 9px;
+  background: var(--primary);
+  color: #fff;
+  font-size: 0.78rem;
+  font-weight: 800;
+}
+
+.reply-form button:hover {
+  background: var(--primary-dark);
+}
+
+.forum-empty {
+  padding: 36px 20px;
+  text-align: center;
+  border: 1px dashed var(--line);
+  border-radius: var(--radius);
+  color: var(--muted);
+  font-size: 0.9rem;
+  background: var(--surface);
+}
+
+/* ---------- 12. Infografías ---------- */
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.info-card {
+  display: flex;
+  flex-direction: column;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.info-card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-md);
+}
+
+.info-btn {
+  position: relative;
+  display: block;
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: var(--ink);
+  cursor: zoom-in;
+  overflow: hidden;
+}
+
+.info-btn img {
+  width: 100%;
+  aspect-ratio: 2 / 3;
+  object-fit: cover;
+  object-position: top;
+  transition: transform 0.6s ease;
+}
+
+.info-card:hover .info-btn img {
+  transform: scale(1.03);
+}
+
+.info-overlay {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  background: rgba(6, 47, 61, 0.55);
+  color: #fff;
+  font-size: 0.82rem;
+  font-weight: 800;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.info-btn:hover .info-overlay,
+.info-btn:focus-visible .info-overlay {
+  opacity: 1;
+}
+
+.info-body {
+  padding: 16px 18px 18px;
+}
+
+.info-body h3 {
+  margin: 8px 0 4px;
+  font-size: 0.98rem;
+}
+
+.info-body p {
+  font-size: 0.82rem;
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+/* ---------- 13. Descargas ---------- */
+.downloads {
+  display: grid;
+  gap: 12px;
+}
+
+.download-row {
+  display: grid;
+  grid-template-columns: 58px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 18px;
+  padding: 18px 20px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  box-shadow: var(--shadow-sm);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.download-row:hover {
+  border-color: rgba(14, 116, 144, 0.45);
+  box-shadow: var(--shadow-md);
+  transform: translateY(-2px);
+}
+
+.pdf-icon {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1px;
+  width: 58px;
+  height: 64px;
+  border-radius: 13px;
+  background: #feece8;
+  color: #d9482f;
+}
+
+.pdf-icon .icon {
+  width: 26px;
+  height: 26px;
+}
+
+.pdf-icon span {
+  font-size: 0.55rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+}
+
+.download-info h3 {
+  font-size: 1rem;
+  margin-bottom: 3px;
+}
+
+.download-info p {
+  font-size: 0.85rem;
+  color: var(--muted);
+  line-height: 1.5;
+}
+
+.download-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 6px;
+  font-size: 0.73rem !important;
+  color: var(--muted);
+}
+
+.download-actions {
+  display: flex;
+  gap: 8px;
+}
+
+/* ---------- 14. Redes ---------- */
+.social-band {
+  position: relative;
+  overflow: hidden;
+  padding: clamp(56px, 8vw, 92px) 0;
+  background: linear-gradient(135deg, #062f3d 0%, #0b4f6c 55%, #0e7490 100%);
+  color: #fff;
+}
+
+.social-band::before,
+.social-band::after {
+  content: "";
+  position: absolute;
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.social-band::before {
+  width: 420px;
+  height: 420px;
+  top: -180px;
+  right: -80px;
+  background: radial-gradient(circle, rgba(34, 211, 238, 0.28), transparent 70%);
+}
+
+.social-band::after {
+  width: 320px;
+  height: 320px;
+  bottom: -180px;
+  left: -60px;
+  background: radial-gradient(circle, rgba(249, 115, 98, 0.22), transparent 70%);
+}
+
+.social-inner {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  align-items: center;
+  gap: clamp(28px, 4vw, 48px);
+}
+
+.social-copy h2 {
+  margin: 0.7rem 0 0.9rem;
+  font-size: clamp(1.8rem, 3.4vw, 2.5rem);
+  color: #fff;
+}
+
+.social-copy > p {
+  color: rgba(255, 255, 255, 0.78);
+  font-size: 0.96rem;
+  line-height: 1.7;
+  max-width: 56ch;
+}
+
+.social-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  margin-top: 16px;
+  font-size: 0.79rem !important;
+  color: rgba(255, 255, 255, 0.62) !important;
+}
+
+.social-note .icon {
+  width: 17px;
+  height: 17px;
+  color: #fda4af;
+  margin-top: 1px;
+}
+
+.social-note code {
+  background: rgba(255, 255, 255, 0.14);
+  color: #a5f3fc;
+}
+
+.social-actions {
+  display: grid;
+  gap: 12px;
+}
+
+.social-btn {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 15px 18px;
+  border-radius: 16px;
+  background: #fff;
+  color: var(--ink);
+  box-shadow: 0 16px 34px -20px rgba(0, 0, 0, 0.7);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.social-btn:hover {
+  color: var(--ink);
+  transform: translateY(-3px);
+  box-shadow: 0 22px 40px -20px rgba(0, 0, 0, 0.8);
+}
+
+.social-btn > .icon:first-child {
+  width: 30px;
+  height: 30px;
+}
+
+.social-btn--youtube > .icon:first-child {
+  color: #ff0033;
+}
+
+.social-btn--tiktok > .icon:first-child {
+  color: #111;
+}
+
+.social-btn span {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.2;
+}
+
+.social-btn small {
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.social-btn strong {
+  font-family: var(--font-head);
+  font-size: 1.05rem;
+}
+
+.social-arrow {
+  width: 18px;
+  height: 18px;
+  margin-left: auto;
+  color: var(--muted);
+}
+
+/* ---------- 15. Footer ---------- */
+.site-footer {
+  padding: 64px 0 26px;
+  background: #061f27;
+  color: rgba(255, 255, 255, 0.68);
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr 1fr;
+  gap: 32px;
+}
+
+.brand--footer {
+  color: #fff;
+}
+
+.brand--footer:hover {
+  color: #fff;
+}
+
+.brand--footer .brand-text small {
+  color: rgba(255, 255, 255, 0.55);
+}
+
+.footer-brand > p {
+  margin-top: 14px;
+  max-width: 32ch;
+  font-size: 0.86rem;
+  line-height: 1.7;
+}
+
+.footer-col h3 {
+  margin-bottom: 13px;
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+  color: #7fcdd2;
+}
+
+.footer-col ul {
+  display: grid;
+  gap: 8px;
+  list-style: none;
+}
+
+.footer-col a,
+.team-list li {
+  font-size: 0.87rem;
+  color: rgba(255, 255, 255, 0.7);
+  line-height: 1.5;
+}
+
+.footer-col a:hover {
+  color: #fff;
+}
+
+.footer-credit {
+  margin-top: 10px;
+  font-size: 0.76rem;
+  color: rgba(255, 255, 255, 0.45);
+}
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px 20px;
+  margin-top: 42px;
+  padding-top: 18px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  font-size: 0.76rem;
+  color: rgba(255, 255, 255, 0.45);
+}
+
+/* ---------- 16. Modales ---------- */
+.modal {
+  position: fixed;
+  inset: 0;
+  z-index: 300;
+  display: none;
+  place-items: center;
+  padding: 24px;
+}
+
+.modal.is-open {
+  display: grid;
+}
+
+.modal-backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(4, 20, 26, 0.78);
+}
+
+.modal-close {
+  display: grid;
+  place-items: center;
+  width: 42px;
+  height: 42px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.14);
+  color: #fff;
+  transition: background 0.2s ease;
+}
+
+.modal-close:hover {
+  background: rgba(255, 255, 255, 0.28);
+}
+
+.modal-close .icon {
+  width: 20px;
+  height: 20px;
+}
+
+.lightbox-panel {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: min(100%, 1100px);
+  max-height: 92vh;
+}
+
+.lightbox-panel > .modal-close {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  z-index: 3;
+}
+
+.lightbox-figure {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-height: 90vh;
+}
+
+.lightbox-figure img {
+  max-width: 100%;
+  max-height: 78vh;
+  width: auto;
+  border-radius: 14px;
+  box-shadow: 0 30px 80px -20px rgba(0, 0, 0, 0.8);
+  background: #0b2b33;
+}
+
+.lightbox-figure figcaption {
+  margin-top: 12px;
+  max-width: 70ch;
+  text-align: center;
+  color: rgba(255, 255, 255, 0.88);
+  font-size: 0.88rem;
+  line-height: 1.5;
+}
+
+.lightbox-nav {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 2;
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 46px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.14);
+  color: #fff;
+  transition: background 0.2s ease;
+}
+
+.lightbox-nav:hover {
+  background: rgba(255, 255, 255, 0.3);
+}
+
+.lightbox-nav .icon {
+  width: 22px;
+  height: 22px;
+}
+
+.lightbox-nav--prev {
+  left: 4px;
+}
+
+.lightbox-nav--next {
+  right: 4px;
+}
+
+.lightbox-nav[hidden] {
+  display: none;
+}
+
+.lightbox-counter {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  z-index: 2;
+  padding: 5px 11px;
+  border-radius: 999px;
+  background: rgba(0, 0, 0, 0.4);
+  color: #fff;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.pdf-panel {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  width: min(100%, 1080px);
+  height: min(90vh, 880px);
+  background: var(--surface);
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: 0 40px 100px -30px rgba(0, 0, 0, 0.7);
+}
+
+.pdf-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 14px 18px;
+  border-bottom: 1px solid var(--line);
+  background: var(--surface);
+}
+
+.pdf-toolbar-kicker {
+  font-size: 0.65rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.pdf-toolbar h2 {
+  font-size: 1.12rem;
+  margin-top: 2px;
+}
+
+.pdf-toolbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.modal-close--inline {
+  background: var(--line-soft);
+  color: var(--ink);
+}
+
+.modal-close--inline:hover {
+  background: var(--line);
+}
+
+.pdf-body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  background: #eaf1f3;
+}
+
+.pdf-body iframe {
+  flex: 1;
+  width: 100%;
+  min-height: 0;
+  border: 0;
+}
+
+.pdf-fallback {
+  padding: 7px 12px;
+  text-align: center;
+  font-size: 0.76rem;
+  color: var(--muted);
+  background: var(--surface);
+  border-top: 1px solid var(--line-soft);
+}
+
+/* ---------- 17. Toast y volver arriba ---------- */
+.toast {
+  position: fixed;
+  bottom: 26px;
+  left: 50%;
+  z-index: 400;
+  transform: translate(-50%, 14px);
+  max-width: min(92vw, 460px);
+  padding: 12px 18px;
+  border-radius: 12px;
+  background: var(--ink);
+  color: #fff;
+  font-size: 0.85rem;
+  font-weight: 600;
+  line-height: 1.45;
+  text-align: center;
+  box-shadow: var(--shadow-lg);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.25s ease, transform 0.25s ease;
+}
+
+.toast.is-show {
+  opacity: 1;
+  transform: translate(-50%, 0);
+}
+
+.back-to-top {
+  position: fixed;
+  right: 22px;
+  bottom: 22px;
+  z-index: 90;
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background: var(--surface);
+  color: var(--primary);
+  box-shadow: var(--shadow-md);
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(12px);
+  transition: opacity 0.25s ease, transform 0.25s ease, background 0.2s ease;
+}
+
+.back-to-top.is-visible {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translateY(0);
+}
+
+.back-to-top:hover {
+  background: var(--mint);
+}
+
+.back-to-top .icon {
+  width: 20px;
+  height: 20px;
+  transform: rotate(90deg);
+}
+
+/* ---------- 18. Animaciones de entrada ---------- */
+.js [data-reveal] {
+  opacity: 0;
+  transform: translateY(22px);
+  transition: opacity 0.7s ease, transform 0.7s cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+.js [data-reveal].is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+/* ---------- 19. Responsive ---------- */
+@media (max-width: 1120px) {
+  .nav-list a {
+    padding: 10px 9px;
+    font-size: 0.84rem;
+  }
+
+  .nav-cta {
+    display: none;
+  }
+}
+
+@media (max-width: 1020px) {
+  .nav-toggle {
+    display: flex;
+  }
+
+  .site-nav {
+    position: fixed;
+    top: var(--header-h);
+    right: 0;
+    z-index: 99;
+    flex-direction: column;
+    align-items: stretch;
+    width: min(340px, 88vw);
+    height: calc(100dvh - var(--header-h));
+    padding: 18px;
+    background: var(--surface);
+    border-left: 1px solid var(--line);
+    box-shadow: -20px 0 50px -30px rgba(0, 0, 0, 0.4);
+    transform: translateX(105%);
+    visibility: hidden;
+    transition: transform 0.3s cubic-bezier(0.2, 0.7, 0.2, 1), visibility 0.3s;
+    overflow-y: auto;
+  }
+
+  .site-header.nav-open .site-nav {
+    transform: translateX(0);
+    visibility: visible;
+  }
+
+  .nav-list {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 2px;
+  }
+
+  .nav-list a {
+    display: block;
+    padding: 13px 14px;
+    font-size: 0.98rem;
+  }
+
+  .nav-list a.is-active::after {
+    left: 14px;
+    right: auto;
+    width: 22px;
+    bottom: 6px;
+  }
+
+  .nav-cta {
+    display: inline-flex;
+    margin: 14px 0 0;
+    width: 100%;
+  }
+
+  .hero-grid {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .hero-copy {
+    max-width: 720px;
+  }
+
+  .hero-art {
+    order: 2;
+  }
+
+  .hero-art img {
+    width: min(100%, 440px);
+  }
+
+  .stats-bar {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px 0;
+  }
+
+  .stat:nth-child(3) {
+    border-left: 0;
+  }
+
+  .stat:nth-child(3),
+  .stat:nth-child(4) {
+    border-top: 1px solid var(--line);
+    padding-top: 16px;
+  }
+
+  .video-layout,
+  .chat-layout,
+  .forum-layout,
+  .audio-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .chat-aside,
+  .forum-composer {
+    position: static;
+  }
+
+  .audio-cover {
+    max-width: 320px;
+  }
+
+  .chat-card {
+    height: 600px;
+  }
+
+  .info-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .social-inner {
+    grid-template-columns: 1fr;
+  }
+
+  .social-actions {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 760px) {
+  .container {
+    width: min(100% - 32px, var(--container));
+  }
+
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+  }
+
+  .gallery-overlay {
+    padding: 14px;
+  }
+
+  .gallery-title {
+    font-size: 0.9rem;
+  }
+
+  .gallery-zoom {
+    display: none;
+  }
+
+  .video-meta {
+    flex-direction: column;
+    padding: 18px;
+  }
+
+  .download-row {
+    grid-template-columns: 52px minmax(0, 1fr);
+    padding: 16px;
+  }
+
+  .pdf-icon {
+    width: 52px;
+    height: 58px;
+  }
+
+  .download-actions {
+    grid-column: 1 / -1;
+    justify-content: flex-end;
+  }
+
+  .reply-form {
+    grid-template-columns: 1fr;
+  }
+
+  .reply-form button {
+    justify-self: start;
+    padding: 8px 16px;
+  }
+
+  .chat-card {
+    height: 560px;
+  }
+
+  .audio-playlist {
+    grid-template-columns: 1fr;
+  }
+
+  .modal {
+    padding: 14px;
+  }
+
+  .lightbox-nav {
+    width: 40px;
+    height: 40px;
+  }
+
+  .lightbox-nav--prev {
+    left: 0;
+  }
+
+  .lightbox-nav--next {
+    right: 0;
+  }
+
+  .pdf-toolbar {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .pdf-toolbar-actions {
+    width: 100%;
+    flex-wrap: wrap;
+  }
+
+  .pdf-panel {
+    height: 92vh;
+  }
+}
+
+@media (max-width: 600px) {
+  .stats-bar {
+    grid-template-columns: 1fr;
+    padding: 18px;
+  }
+
+  .stat {
+    padding: 6px 4px;
+  }
+
+  .stat + .stat {
+    border-left: 0;
+    border-top: 1px solid var(--line);
+    padding-top: 14px;
+  }
+
+  .stat:nth-child(3),
+  .stat:nth-child(4) {
+    padding-top: 14px;
+  }
+
+  .info-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .info-btn img {
+    aspect-ratio: 3 / 4;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 26px;
+  }
+
+  .social-actions {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-actions .btn {
+    width: 100%;
+  }
+
+  .filter-row {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .section-head h2 {
+    font-size: 1.8rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .gallery-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .brand-text strong {
+    font-size: 0.92rem;
+  }
+
+  .brand-text small {
+    font-size: 0.58rem;
+  }
+
+  .brand img {
+    width: 40px;
+    height: 40px;
+  }
+
+  .download-actions .btn {
+    flex: 1;
+  }
+
+  .chat-card {
+    height: 540px;
+  }
+
+  .msg-bubble {
+    max-width: 86%;
+  }
+}
+
+/* ---------- 19b. Fuentes oficiales ---------- */
+.sources-panel {
+  margin-top: 28px;
+  padding: clamp(20px, 3vw, 28px);
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow-sm);
+}
+
+.sources-panel h3 {
+  margin-bottom: 6px;
+  font-size: 1.05rem;
+}
+
+.sources-panel > p {
+  max-width: 70ch;
+  color: var(--muted);
+  font-size: 0.88rem;
+  line-height: 1.6;
+}
+
+.sources-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px 24px;
+  margin: 16px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.sources-list li {
+  position: relative;
+  padding-left: 18px;
+  font-size: 0.86rem;
+  line-height: 1.5;
+}
+
+.sources-list li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.55em;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--primary);
+}
+
+.sources-list a,
+.sources-note a,
+.note a {
+  color: var(--primary);
+  font-weight: 700;
+}
+
+.sources-list a:hover,
+.sources-note a:hover,
+.note a:hover {
+  text-decoration: underline;
+}
+
+.sources-note {
+  margin-top: 14px;
+  color: var(--muted);
+  font-size: 0.78rem;
+}
+
+@media (max-width: 720px) {
+  .sources-list {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ---------- 20. Accesibilidad: movimiento reducido ---------- */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+
+  .js [data-reveal] {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+  </style>
+
+  <script>document.documentElement.classList.add("js");</script>
+  <noscript>
+    <style>[data-reveal] { opacity: 1 !important; transform: none !important; }</style>
+  </noscript>
+</head>
+<body>
+
+  <!-- Sprite de iconos -->
+  <svg xmlns="http://www.w3.org/2000/svg" class="sprite" aria-hidden="true" focusable="false">
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m0 0 4-4m-4 4-4-4M5 21h14"/></symbol>
+    <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5-11-6.5Z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M20.8 5.6a5.5 5.5 0 0 0-7.8 0L12 6.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 22l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8Z"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 11.5A8.4 8.4 0 0 1 12.6 20H7l-4 3v-6.4A8.4 8.4 0 1 1 21 11.5Z"/></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7Z"/></symbol>
+    <symbol id="i-trash" viewBox="0 0 24 24"><path d="M4 7h16M9 7V4h6v3M6 7l1 14h10l1-14M10 11v6M14 11v6"/></symbol>
+    <symbol id="i-pdf" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8l-5-5Z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M4 12.5 9.5 18 20 6.5"/></symbol>
+    <symbol id="i-chevron-left" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></symbol>
+    <symbol id="i-chevron-right" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9"/><path d="M18 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h5"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3 4 6v6c0 5 3.5 8 8 9 4.5-1 8-4 8-9V6l-8-3Z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></symbol>
+    <symbol id="i-unlock" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="11" rx="2"/><path d="M8 10V7a4 4 0 0 1 7.5-2"/></symbol>
+    <symbol id="i-youtube" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M22.5 12s0-3.3-.42-4.88a2.55 2.55 0 0 0-1.8-1.8C18.7 4.9 12 4.9 12 4.9s-6.7 0-8.28.42a2.55 2.55 0 0 0-1.8 1.8C1.5 8.7 1.5 12 1.5 12s0 3.3.42 4.88a2.55 2.55 0 0 0 1.8 1.8c1.58.42 8.28.42 8.28.42s6.7 0 8.28-.42a2.55 2.55 0 0 0 1.8-1.8C22.5 15.3 22.5 12 22.5 12ZM9.9 15.2V8.8l5.5 3.2-5.5 3.2Z"/></symbol>
+    <symbol id="i-tiktok" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M16.6 3c.3 2.1 1.5 3.6 3.4 3.9v2.6c-1.3.1-2.4-.3-3.5-1v5.4c0 3.2-2.2 5.1-4.9 5.1-2.6 0-4.6-2-4.6-4.6 0-2.8 2.3-4.7 5.1-4.4v2.7c-1.3-.3-2.4.4-2.4 1.7 0 1.1.8 1.9 1.9 1.9 1.3 0 2.1-.9 2.1-2.3V3h2.9Z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></symbol>
+    <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 3 2.5 20h19L12 3Z"/><path d="M12 9v5M12 17.5v.5"/></symbol>
+    <symbol id="i-drop" viewBox="0 0 24 24"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11Z"/><path d="M9 14a3 3 0 0 0 3 3"/></symbol>
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="m3 11 9-8 9 8"/><path d="M5 10v10h14V10M9 20v-6h6v6"/></symbol>
+  </svg>
+
+  <a class="skip-link" href="#contenido">Saltar al contenido principal</a>
+
+  <!-- ================= HEADER ================= -->
+  <header class="site-header" id="inicio">
+    <div class="container header-inner">
+      <a class="brand" href="#inicio" aria-label="Medicina Humana — ir al inicio">
+        <img src="assets/img/logo.svg" alt="" width="46" height="46">
+        <span class="brand-text">
+          <strong>Medicina Humana</strong>
+          <small>Dengue en Piura · Unidad II</small>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-controls="menu-principal" aria-expanded="false" aria-label="Abrir menú de navegación">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="site-nav" id="menu-principal" aria-label="Navegación principal">
+        <ul class="nav-list">
+          <li><a href="#galeria">Galería</a></li>
+          <li><a href="#videos">Videos</a></li>
+          <li><a href="#podcast">Audio</a></li>
+          <li><a href="#chat">Chat</a></li>
+          <li><a href="#foro">Foro</a></li>
+          <li><a href="#infografias">Infografías</a></li>
+          <li><a href="#descargas">Descargas</a></li>
+        </ul>
+        <a class="btn btn-primary btn-sm nav-cta" href="#redes">
+          Síguenos
+          <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
+        </a>
+      </nav>
+    </div>
+    <div class="scroll-progress" aria-hidden="true"><span id="scroll-progress-bar"></span></div>
+  </header>
+
+  <main id="contenido">
+
+    <!-- ================= HERO ================= -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-glow hero-glow--one" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow--two" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <div class="hero-copy" data-reveal>
+          <p class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            Proyecto académico · Dengue en Piura
+          </p>
+          <h1 id="hero-title">
+            Las lluvias dejan agua estancada.
+            <span class="highlight">El dengue se previene entre todos.</span>
+          </h1>
+          <p class="lead">
+            Piura enfrenta lluvias intensas y acumulación de agua en tanques, baldes y
+            cisternas. Aprende a eliminar criaderos, reconocer los signos de alarma y
+            proteger a tu familia con información de <strong>fuentes oficiales</strong>.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#galeria">
+              Explorar recursos
+              <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg>
+            </a>
+            <a class="btn btn-ghost" href="#descargas">
+              <svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg>
+              Descargar guía
+            </a>
+          </div>
+          <ul class="hero-micro" role="list">
+            <li><svg class="icon" aria-hidden="true"><use href="#i-unlock"></use></svg> Acceso libre</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-check"></use></svg> Sin registro</li>
+            <li><svg class="icon" aria-hidden="true"><use href="#i-shield"></use></svg> Fuentes oficiales</li>
+          </ul>
+        </div>
+
+        <div class="hero-art" data-reveal>
+          <img src="assets/img/hero-ilustracion.svg" alt="Mosquito Aedes aegypti y mensajes de prevención del dengue en Piura" width="860" height="860">
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="stats-bar" data-reveal>
+          <div class="stat">
+            <strong>6</strong>
+            <span>imágenes con licencia</span>
+          </div>
+          <div class="stat">
+            <strong>2</strong>
+            <span>videos oficiales OPS/OMS</span>
+          </div>
+          <div class="stat">
+            <strong>4</strong>
+            <span>infografías descargables</span>
+          </div>
+          <div class="stat">
+            <strong>3</strong>
+            <span>PDF de acceso libre</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= GALERÍA ================= -->
+    <section class="section" id="galeria" aria-labelledby="galeria-title">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> Galería de fotos</p>
+          <h2 id="galeria-title">El vector, los criaderos y la comunidad</h2>
+          <p class="lead">
+            Una selección de fotografías con licencia verificada para reconocer al
+            <em>Aedes aegypti</em>, identificar criaderos y entender por qué Piura es
+            vulnerable durante las lluvias. Haz clic en cualquier imagen para ampliarla.
+          </p>
+        </div>
+
+        <div class="filter-row" data-reveal>
+          <div class="filter-group" role="group" aria-label="Filtrar galería por categoría">
+            <button class="chip is-active" type="button" data-filter="all">Todas</button>
+            <button class="chip" type="button" data-filter="aedes">Aedes</button>
+            <button class="chip" type="button" data-filter="criaderos">Criaderos</button>
+            <button class="chip" type="button" data-filter="piura">Piura</button>
+            <button class="chip" type="button" data-filter="comunidad">Comunidad</button>
+          </div>
+          <p class="filter-count" id="gallery-count" aria-live="polite">6 imágenes</p>
+        </div>
+
+        <div class="gallery-grid" id="gallery-grid">
+          <figure class="gallery-item" data-category="aedes" data-reveal>
+            <button class="gallery-btn" type="button" data-lightbox-group="galeria" data-caption="Aedes aegypti adulto. Imagen de James Gathany / CDC, dominio público.">
+              <img src="assets/img/galeria-aedes.jpg" alt="Mosquito Aedes aegypti adulto" loading="lazy" width="1000" height="750">
+              <span class="gallery-overlay">
+                <span class="gallery-tag">Aedes aegypti</span>
+                <span class="gallery-title">El mosquito que transmite el dengue</span>
+                <span class="gallery-zoom"><svg class="icon" aria-hidden="true"><use href="#i-eye"></use></svg> Ampliar</span>
+              </span>
+            </button>
+          </figure>
+
+          <figure class="gallery-item" data-category="aedes" data-reveal>
+            <button class="gallery-btn" type="button" data-lightbox-group="galeria" data-caption="Aedes aegypti durante la picadura. Imagen del Departamento de Agricultura de EE. UU., dominio público.">
+              <img src="assets/img/galeria-picadura.jpg" alt="Mosquito Aedes aegypti picando la piel" loading="lazy" width="1000" height="750">
+              <span class="gallery-overlay">
+                <span class="gallery-tag">Aedes aegypti</span>
+                <span class="gallery-title">Pica principalmente de día</span>
+                <span class="gallery-zoom"><svg class="icon" aria-hidden="true"><use href="#i-eye"></use></svg> Ampliar</span>
+              </span>
+            </button>
+          </figure>
+
+          <figure class="gallery-item" data-category="criaderos" data-reveal>
+            <button class="gallery-btn" type="button" data-lightbox-group="galeria" data-caption="Larvas de Aedes aegypti en un recipiente con agua. Imagen de NIAID / Wikimedia Commons, CC BY 2.0.">
+              <img src="assets/img/galeria-larvas.jpg" alt="Larvas de mosquito en agua estancada" loading="lazy" width="1000" height="750">
+              <span class="gallery-overlay">
+                <span class="gallery-tag">Criaderos</span>
+                <span class="gallery-title">Larvas en agua estancada</span>
+                <span class="gallery-zoom"><svg class="icon" aria-hidden="true"><use href="#i-eye"></use></svg> Ampliar</span>
+              </span>
+            </button>
+          </figure>
+
+          <figure class="gallery-item" data-category="criaderos" data-reveal>
+            <button class="gallery-btn" type="button" data-lightbox-group="galeria" data-caption="Recipiente con agua inspeccionado durante una jornada de control del Aedes aegypti. Prefeitura de Pelotas / Wikimedia Commons, dominio público.">
+              <img src="assets/img/galeria-criadero.jpg" alt="Recipiente con agua que puede convertirse en criadero" loading="lazy" width="1000" height="750">
+              <span class="gallery-overlay">
+                <span class="gallery-tag">Criaderos</span>
+                <span class="gallery-title">Un balde puede ser un criadero</span>
+                <span class="gallery-zoom"><svg class="icon" aria-hidden="true"><use href="#i-eye"></use></svg> Ampliar</span>
+              </span>
+            </button>
+          </figure>
+
+          <figure class="gallery-item" data-category="piura" data-reveal>
+            <button class="gallery-btn" type="button" data-lightbox-group="galeria" data-caption="Río Piura durante una crecida por lluvias intensas. Ministerio de Defensa del Perú / Wikimedia Commons, CC BY 2.0.">
+              <img src="assets/img/galeria-piura.jpg" alt="Vista aérea del río Piura durante una crecida" loading="lazy" width="1000" height="750">
+              <span class="gallery-overlay">
+                <span class="gallery-tag">Piura</span>
+                <span class="gallery-title">Lluvias intensas y agua acumulada</span>
+                <span class="gallery-zoom"><svg class="icon" aria-hidden="true"><use href="#i-eye"></use></svg> Ampliar</span>
+              </span>
+            </button>
+          </figure>
+
+          <figure class="gallery-item" data-category="comunidad" data-reveal>
+            <button class="gallery-btn" type="button" data-lightbox-group="galeria" data-caption="Agentes de control inspeccionan depósitos de agua. Prefeitura de Pelotas / Wikimedia Commons, dominio público.">
+              <img src="assets/img/galeria-comunidad.jpg" alt="Agentes de salud inspeccionando un depósito de agua" loading="lazy" width="1000" height="750">
+              <span class="gallery-overlay">
+                <span class="gallery-tag">Comunidad</span>
+                <span class="gallery-title">La prevención se hace en equipo</span>
+                <span class="gallery-zoom"><svg class="icon" aria-hidden="true"><use href="#i-eye"></use></svg> Ampliar</span>
+              </span>
+            </button>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= VIDEOS ================= -->
+    <section class="section section--tint" id="videos" aria-labelledby="videos-title">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> Sección de videos</p>
+          <h2 id="videos-title">Videos oficiales de la OPS/OMS</h2>
+          <p class="lead">
+            Dos videos de la Organización Panamericana de la Salud para reconocer los
+            signos de alarma y aprender a cuidar a una persona con dengue en casa. Se
+            reproducen dentro de la página desde YouTube.
+          </p>
+        </div>
+
+        <div class="video-layout" data-reveal>
+          <div class="video-feature">
+            <div class="video-frame">
+              <iframe id="featured-video"
+                      src="https://www.youtube-nocookie.com/embed/He0c0RG-NI0?rel=0&amp;hl=es"
+                      title="Signos de alarma del dengue — OPS/OMS"
+                      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                      allowfullscreen loading="lazy"></iframe>
+            </div>
+            <div class="video-meta">
+              <div>
+                <p class="video-kicker">Video destacado · OPS/OMS</p>
+                <h3 id="featured-video-title">Signos de alarma del dengue</h3>
+                <p id="featured-video-desc">Video oficial de la OPS/OMS. Aprende a reconocer los signos de alarma y cuándo buscar atención.</p>
+              </div>
+              <button class="btn btn-soft btn-sm" type="button" id="video-fullscreen">
+                <svg class="icon" aria-hidden="true"><use href="#i-play"></use></svg>
+                Reproducir
+              </button>
+            </div>
+          </div>
+
+          <div class="video-playlist" aria-label="Lista de videos">
+            <h3 class="playlist-title">Lista de reproducción</h3>
+
+            <button class="video-card is-active" type="button"
+                    data-youtube="He0c0RG-NI0"
+                    data-title="Signos de alarma del dengue"
+                    data-desc="Video oficial de la OPS/OMS. Aprende a reconocer los signos de alarma y cuándo buscar atención.">
+              <span class="video-thumb">
+                <img src="assets/img/poster-video-1.svg" alt="" width="1280" height="720" loading="lazy">
+                <span class="video-play"><svg class="icon" aria-hidden="true"><use href="#i-play"></use></svg></span>
+              </span>
+              <span class="video-card-body">
+                <span class="video-card-title">Signos de alarma del dengue</span>
+                <span class="video-card-meta">OPS/OMS · Video oficial</span>
+              </span>
+            </button>
+
+            <button class="video-card" type="button"
+                    data-youtube="LshC0Ey24AY"
+                    data-title="Dengue: cuidados en casa"
+                    data-desc="Hidratación, reposo y señales de alarma para cuidar a una persona con dengue en el hogar.">
+              <span class="video-thumb">
+                <img src="assets/img/poster-video-2.svg" alt="" width="1280" height="720" loading="lazy">
+                <span class="video-play"><svg class="icon" aria-hidden="true"><use href="#i-play"></use></svg></span>
+              </span>
+              <span class="video-card-body">
+                <span class="video-card-title">Dengue: cuidados en casa</span>
+                <span class="video-card-meta">OPS/OMS · Video oficial</span>
+              </span>
+            </button>
+          </div>
+        </div>
+
+        <p class="note" data-reveal>
+          <svg class="icon" aria-hidden="true"><use href="#i-alert"></use></svg>
+          <span>
+            Videos incrustados desde el canal oficial de la OPS/OMS. Si no cargan,
+            ábrelos en YouTube:
+            <a href="https://www.youtube.com/watch?v=He0c0RG-NI0" target="_blank" rel="noopener">signos de alarma</a>
+            y
+            <a href="https://www.youtube.com/watch?v=LshC0Ey24AY" target="_blank" rel="noopener">cuidados en casa</a>.
+          </span>
+        </p>
+      </div>
+    </section>
+
+    <!-- ================= AUDIO ================= -->
+    <section class="section" id="podcast" aria-labelledby="podcast-title">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> Reproductor de audio</p>
+          <h2 id="podcast-title">Escucha y aprende</h2>
+          <p class="lead">
+            Dos audios educativos elaborados por el equipo a partir de información de la
+            OPS/OMS, los CDC y el CDC Perú/MINSA. Ideales para repasar mientras caminas
+            o te preparas para la exposición.
+          </p>
+        </div>
+
+        <div class="audio-layout" data-reveal>
+          <div class="audio-cover">
+            <img id="audio-cover-img" src="assets/img/audio-podcast.svg" alt="Portada del audio Dengue en Piura: prevención en casa" width="600" height="600">
+          </div>
+
+          <div class="audio-panel">
+            <div class="audio-visual" id="audio-visual" aria-hidden="true">
+              <span></span><span></span><span></span><span></span><span></span><span></span>
+              <span></span><span></span><span></span><span></span><span></span><span></span>
+            </div>
+
+            <p class="audio-kicker" id="audio-kicker">Audio educativo</p>
+            <h3 id="audio-title">Dengue en Piura: prevención en casa</h3>
+            <p id="audio-desc" class="audio-desc">Qué es el dengue, cómo se reproduce el Aedes aegypti y qué hacer para eliminar criaderos.</p>
+
+            <audio id="audio-player" controls preload="metadata" src="assets/audio/podcast-dengue-piura.mp3">
+              Tu navegador no admite la reproducción de audio HTML5.
+            </audio>
+
+            <details class="transcript">
+              <summary>Ver transcripción resumida</summary>
+              <p>
+                <strong>Locutora:</strong> El dengue es una enfermedad viral transmitida por
+                la picadura del <em>Aedes aegypti</em>. En Piura, las lluvias intensas y el
+                agua que almacenamos en tanques, baldes y cisternas pueden convertirse en
+                criaderos.
+              </p>
+              <p>
+                <strong>Locutora:</strong> El mosquito se reproduce en agua limpia y estancada.
+                Sus huevos pueden sobrevivir meses en las paredes de los recipientes. Para
+                prevenirlo, aplica cuatro pasos: lava, tapa, voltea y tira.
+              </p>
+              <p>
+                <strong>Locutora:</strong> Revisa tu patio, azotea y jardín cada semana. Si
+                presentas fiebre, dolor de cabeza o sarpullido, acude al establecimiento de
+                salud. Y si hay dolor abdominal intenso, vómitos persistentes o sangrado,
+                busca atención de inmediato.
+              </p>
+            </details>
+
+            <div class="audio-playlist" aria-label="Lista de audios">
+              <button class="audio-track is-active" type="button"
+                      data-src="assets/audio/podcast-dengue-piura.mp3"
+                      data-cover="assets/img/audio-podcast.svg"
+                      data-kicker="Audio educativo"
+                      data-title="Dengue en Piura: prevención en casa"
+                      data-desc="Qué es el dengue, cómo se reproduce el Aedes aegypti y qué hacer para eliminar criaderos.">
+                <span class="track-eq" aria-hidden="true"><i></i><i></i><i></i></span>
+                <span class="track-body">
+                  <strong>Dengue en Piura: prevención en casa</strong>
+                  <small>Audio · 01:35</small>
+                </span>
+              </button>
+
+              <button class="audio-track" type="button"
+                      data-src="assets/audio/entrevista-signos-alarma.mp3"
+                      data-cover="assets/img/audio-entrevista.svg"
+                      data-kicker="Audio educativo"
+                      data-title="Signos de alarma: cuándo acudir"
+                      data-desc="Cómo reconocer los signos de alarma y qué hacer mientras buscas atención.">
+                <span class="track-eq" aria-hidden="true"><i></i><i></i><i></i></span>
+                <span class="track-body">
+                  <strong>Signos de alarma: cuándo acudir</strong>
+                  <small>Audio · 01:16</small>
+                </span>
+              </button>
+            </div>
+
+            <p class="note note--small">
+              <svg class="icon" aria-hidden="true"><use href="#i-alert"></use></svg>
+              <span>
+                Narración educativa del equipo. Escucha también el podcast oficial de la
+                OPS/OMS:
+                <a href="https://www.paho.org/es/documentos/hablemos-salud-episodio-33-nino-salud" target="_blank" rel="noopener">El Niño y la salud</a>.
+              </span>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CHAT ================= -->
+    <section class="section section--tint" id="chat" aria-labelledby="chat-title">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> Chat académico</p>
+          <h2 id="chat-title">Pregunta y aprende</h2>
+          <p class="lead">
+            Un asistente simulado responde dudas frecuentes sobre dengue, criaderos,
+            signos de alarma y prevención en Piura. Las respuestas son informativas y no
+            reemplazan la consulta médica.
+          </p>
+        </div>
+
+        <div class="chat-layout" data-reveal>
+          <aside class="chat-aside">
+            <h3>Temas frecuentes</h3>
+            <p>Selecciona un tema para iniciar la conversación.</p>
+            <div class="topic-list">
+              <button class="topic-btn" type="button" data-topic="¿Cómo elimino los criaderos de dengue?">
+                <span class="topic-icon"><svg class="icon" aria-hidden="true"><use href="#i-drop"></use></svg></span>
+                <span><strong>Criaderos</strong><small>Lava, tapa, voltea y tira</small></span>
+              </button>
+              <button class="topic-btn" type="button" data-topic="¿Cuáles son los signos de alarma del dengue?">
+                <span class="topic-icon"><svg class="icon" aria-hidden="true"><use href="#i-alert"></use></svg></span>
+                <span><strong>Signos de alarma</strong><small>Cuándo acudir de inmediato</small></span>
+              </button>
+              <button class="topic-btn" type="button" data-topic="¿Qué protección personal debo usar contra el mosquito?">
+                <span class="topic-icon"><svg class="icon" aria-hidden="true"><use href="#i-shield"></use></svg></span>
+                <span><strong>Protección personal</strong><small>Repelente, ropa y mosquitero</small></span>
+              </button>
+              <button class="topic-btn" type="button" data-topic="¿Cómo descargo los PDF del sitio?">
+                <span class="topic-icon"><svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg></span>
+                <span><strong>Descargas</strong><small>Acceso a los PDF</small></span>
+              </button>
+            </div>
+            <div class="chat-disclaimer">
+              <svg class="icon" aria-hidden="true"><use href="#i-alert"></use></svg>
+              <p>Si hay signos de alarma, acude al establecimiento de salud más cercano. Este chat <strong>no reemplaza</strong> la consulta médica.</p>
+            </div>
+          </aside>
+
+          <div class="chat-card">
+            <div class="chat-header">
+              <img src="assets/img/avatar-asesor.svg" alt="" width="46" height="46">
+              <div class="chat-identity">
+                <strong>Asistente de dengue</strong>
+                <span class="chat-status"><span class="status-dot" aria-hidden="true"></span> En línea · respuestas simuladas</span>
+              </div>
+              <button class="icon-btn" type="button" id="chat-clear" aria-label="Borrar historial del chat" title="Borrar historial">
+                <svg class="icon" aria-hidden="true"><use href="#i-trash"></use></svg>
+              </button>
+            </div>
+
+            <div class="chat-messages" id="chat-messages" role="log" aria-live="polite" aria-label="Mensajes del chat"></div>
+
+            <div class="chat-quick" id="chat-quick" aria-label="Preguntas sugeridas">
+              <button type="button" class="chip chip--sm" data-question="¿Cómo elimino los criaderos de dengue?">¿Cómo elimino criaderos?</button>
+              <button type="button" class="chip chip--sm" data-question="¿Cuáles son los signos de alarma del dengue?">Signos de alarma</button>
+              <button type="button" class="chip chip--sm" data-question="¿Puedo tomar ibuprofeno si tengo dengue?">¿Puedo tomar ibuprofeno?</button>
+              <button type="button" class="chip chip--sm" data-question="¿Qué hacer en Piura con las lluvias?">Lluvias en Piura</button>
+            </div>
+
+            <form class="chat-form" id="chat-form" autocomplete="off">
+              <label class="sr-only" for="chat-input">Escribe tu mensaje</label>
+              <textarea id="chat-input" rows="1" maxlength="400" placeholder="Escribe tu pregunta…" required></textarea>
+              <button class="chat-send" type="submit" aria-label="Enviar mensaje">
+                <svg class="icon" aria-hidden="true"><use href="#i-send"></use></svg>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= FORO ================= -->
+    <section class="section" id="foro" aria-labelledby="foro-title">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> Foros de discusión</p>
+          <h2 id="foro-title">Comparte y debate</h2>
+          <p class="lead">
+            Un espacio para intercambiar ideas sobre prevención del dengue en Piura. Las
+            publicaciones se guardan en tu navegador para que puedas probar el foro.
+          </p>
+        </div>
+
+        <div class="forum-layout" data-reveal>
+          <aside class="forum-composer">
+            <h3>Nueva publicación</h3>
+            <p class="note note--small">Sé respetuoso y cita fuentes oficiales cuando compartas información sobre salud.</p>
+
+            <form id="forum-form" novalidate>
+              <div class="field">
+                <label for="forum-name">Tu nombre</label>
+                <input id="forum-name" name="name" type="text" maxlength="40" placeholder="Ej. Ana Torres" required>
+              </div>
+
+              <div class="field">
+                <label for="forum-category">Categoría</label>
+                <select id="forum-category" name="category">
+                  <option value="Prevención en casa">Prevención en casa</option>
+                  <option value="Signos de alarma">Signos de alarma</option>
+                  <option value="Piura y lluvias">Piura y lluvias</option>
+                  <option value="Aedes aegypti">Aedes aegypti</option>
+                  <option value="Salud comunitaria">Salud comunitaria</option>
+                  <option value="Vida estudiantil">Vida estudiantil</option>
+                </select>
+              </div>
+
+              <div class="field">
+                <label for="forum-message">Mensaje</label>
+                <textarea id="forum-message" name="message" rows="4" maxlength="500" placeholder="Escribe tu pregunta o comentario…" required></textarea>
+                <div class="field-counter"><span id="forum-counter">0</span>/500</div>
+              </div>
+
+              <button class="btn btn-primary btn-block" type="submit">
+                <svg class="icon" aria-hidden="true"><use href="#i-chat"></use></svg>
+                Publicar en el foro
+              </button>
+              <p class="form-feedback" id="forum-feedback" role="status" aria-live="polite"></p>
+            </form>
+          </aside>
+
+          <div class="forum-feed">
+            <div class="forum-toolbar">
+              <div class="filter-group" role="group" aria-label="Filtrar publicaciones">
+                <button class="chip is-active" type="button" data-forum-filter="all">Todas</button>
+                <button class="chip" type="button" data-forum-filter="Prevención en casa">Prevención en casa</button>
+                <button class="chip" type="button" data-forum-filter="Signos de alarma">Signos de alarma</button>
+                <button class="chip" type="button" data-forum-filter="Piura y lluvias">Piura y lluvias</button>
+                <button class="chip" type="button" data-forum-filter="Aedes aegypti">Aedes aegypti</button>
+                <button class="chip" type="button" data-forum-filter="Salud comunitaria">Salud comunitaria</button>
+                <button class="chip" type="button" data-forum-filter="Vida estudiantil">Vida estudiantil</button>
+              </div>
+              <label class="sort-control">
+                <span class="sr-only">Ordenar publicaciones</span>
+                <select id="forum-sort">
+                  <option value="recent">Más recientes</option>
+                  <option value="popular">Más populares</option>
+                </select>
+              </label>
+            </div>
+
+            <div id="forum-posts" class="forum-posts" aria-live="polite"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= INFOGRAFÍAS ================= -->
+    <section class="section section--tint" id="infografias" aria-labelledby="infografias-title">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> Infografías</p>
+          <h2 id="infografias-title">Información que se entiende</h2>
+          <p class="lead">
+            Cuatro infografías para entender el ciclo del mosquito, los criaderos, los
+            signos de alarma y la protección en casa. Haz clic para ampliarlas.
+          </p>
+        </div>
+
+        <div class="info-grid">
+          <article class="info-card" data-reveal>
+            <button class="info-btn" type="button" data-lightbox-group="infografias" data-caption="Criadero cero — Infografía académica sobre prevención del dengue.">
+              <img src="assets/img/infografia-criadero-cero.svg" alt="Infografía Criadero cero: lava, tapa, voltea y tira" loading="lazy" width="900" height="1350">
+              <span class="info-overlay"><svg class="icon" aria-hidden="true"><use href="#i-eye"></use></svg> Ver infografía</span>
+            </button>
+            <div class="info-body">
+              <span class="tag tag--green">Prevención</span>
+              <h3>Criadero cero</h3>
+              <p>Lava, tapa, voltea y tira: cuatro pasos para cortar el ciclo del <em>Aedes aegypti</em>.</p>
+            </div>
+          </article>
+
+          <article class="info-card" data-reveal>
+            <button class="info-btn" type="button" data-lightbox-group="infografias" data-caption="Signos de alarma del dengue — Infografía académica.">
+              <img src="assets/img/infografia-signos-alarma.svg" alt="Infografía sobre los signos de alarma del dengue" loading="lazy" width="900" height="1350">
+              <span class="info-overlay"><svg class="icon" aria-hidden="true"><use href="#i-eye"></use></svg> Ver infografía</span>
+            </button>
+            <div class="info-body">
+              <span class="tag tag--coral">Signos de alarma</span>
+              <h3>Signos de alarma</h3>
+              <p>Reconocerlos a tiempo puede salvar una vida. No esperes a que la fiebre baje.</p>
+            </div>
+          </article>
+
+          <article class="info-card" data-reveal>
+            <button class="info-btn" type="button" data-lightbox-group="infografias" data-caption="Piura: lluvias y agua segura — Infografía académica.">
+              <img src="assets/img/infografia-piura-lluvias.svg" alt="Infografía sobre lluvias y agua segura en Piura" loading="lazy" width="900" height="1350">
+              <span class="info-overlay"><svg class="icon" aria-hidden="true"><use href="#i-eye"></use></svg> Ver infografía</span>
+            </button>
+            <div class="info-body">
+              <span class="tag tag--sky">Piura</span>
+              <h3>Lluvias y agua segura</h3>
+              <p>Qué hacer antes, durante y después de las lluvias intensas.</p>
+            </div>
+          </article>
+
+          <article class="info-card" data-reveal>
+            <button class="info-btn" type="button" data-lightbox-group="infografias" data-caption="Protégete y protege — Infografía académica sobre protección personal y comunitaria.">
+              <img src="assets/img/infografia-proteccion.svg" alt="Infografía sobre protección personal, hogar y comunidad" loading="lazy" width="900" height="1350">
+              <span class="info-overlay"><svg class="icon" aria-hidden="true"><use href="#i-eye"></use></svg> Ver infografía</span>
+            </button>
+            <div class="info-body">
+              <span class="tag tag--teal">Protección</span>
+              <h3>Protégete y protege</h3>
+              <p>Tres capas de prevención: persona, hogar y comunidad.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= DESCARGAS ================= -->
+    <section class="section" id="descargas" aria-labelledby="descargas-title">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> Centro de descargas</p>
+          <h2 id="descargas-title">Documentos de acceso libre</h2>
+          <p class="lead">
+            Visualiza y descarga los PDF directamente, sin crear una cuenta. Son resúmenes
+            académicos elaborados a partir de fuentes oficiales.
+          </p>
+        </div>
+
+        <div class="downloads" data-reveal>
+          <article class="download-row">
+            <div class="pdf-icon" aria-hidden="true">
+              <svg class="icon"><use href="#i-pdf"></use></svg>
+              <span>PDF</span>
+            </div>
+            <div class="download-info">
+              <h3>Guía de prevención del dengue en Piura</h3>
+              <p>Lluvias, agua almacenada y control del <em>Aedes aegypti</em>.</p>
+              <p class="download-meta"><span>3 páginas</span><span>·</span><span>40 KB</span><span>·</span><span>Acceso libre</span></p>
+            </div>
+            <div class="download-actions">
+              <button class="btn btn-ghost btn-sm" type="button"
+                      data-pdf="assets/pdf/guia-prevencion-dengue.pdf"
+                      data-pdf-title="Guía de prevención del dengue en Piura">
+                <svg class="icon" aria-hidden="true"><use href="#i-eye"></use></svg>
+                Ver
+              </button>
+              <a class="btn btn-primary btn-sm" href="assets/pdf/guia-prevencion-dengue.pdf" download>
+                <svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg>
+                Descargar
+              </a>
+            </div>
+          </article>
+
+          <article class="download-row">
+            <div class="pdf-icon" aria-hidden="true">
+              <svg class="icon"><use href="#i-pdf"></use></svg>
+              <span>PDF</span>
+            </div>
+            <div class="download-info">
+              <h3>Signos de alarma y atención oportuna</h3>
+              <p>Cuándo acudir de inmediato y qué no hacer.</p>
+              <p class="download-meta"><span>2 páginas</span><span>·</span><span>37 KB</span><span>·</span><span>Acceso libre</span></p>
+            </div>
+            <div class="download-actions">
+              <button class="btn btn-ghost btn-sm" type="button"
+                      data-pdf="assets/pdf/signos-alarma-dengue.pdf"
+                      data-pdf-title="Signos de alarma y atención oportuna">
+                <svg class="icon" aria-hidden="true"><use href="#i-eye"></use></svg>
+                Ver
+              </button>
+              <a class="btn btn-primary btn-sm" href="assets/pdf/signos-alarma-dengue.pdf" download>
+                <svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg>
+                Descargar
+              </a>
+            </div>
+          </article>
+
+          <article class="download-row">
+            <div class="pdf-icon" aria-hidden="true">
+              <svg class="icon"><use href="#i-pdf"></use></svg>
+              <span>PDF</span>
+            </div>
+            <div class="download-info">
+              <h3>Agua segura y control de criaderos</h3>
+              <p>Tanques, baldes, cisternas y patios.</p>
+              <p class="download-meta"><span>2 páginas</span><span>·</span><span>38 KB</span><span>·</span><span>Acceso libre</span></p>
+            </div>
+            <div class="download-actions">
+              <button class="btn btn-ghost btn-sm" type="button"
+                      data-pdf="assets/pdf/agua-segura-criaderos.pdf"
+                      data-pdf-title="Agua segura y control de criaderos">
+                <svg class="icon" aria-hidden="true"><use href="#i-eye"></use></svg>
+                Ver
+              </button>
+              <a class="btn btn-primary btn-sm" href="assets/pdf/agua-segura-criaderos.pdf" download>
+                <svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg>
+                Descargar
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <p class="note" data-reveal>
+          <svg class="icon" aria-hidden="true"><use href="#i-unlock"></use></svg>
+          <span>
+            <strong>Acceso libre:</strong> no se solicita registro, correo ni contraseña. Los
+            documentos pueden visualizarse en el navegador o descargarse para estudiar sin conexión.
+          </span>
+        </p>
+
+        <div class="sources-panel" id="fuentes" data-reveal>
+          <h3>Fuentes oficiales consultadas</h3>
+          <p>Los contenidos se basan en información pública de estas instituciones. Los enlaces se abren en una nueva pestaña.</p>
+          <ul class="sources-list">
+            <li><a href="https://www.paho.org/es/temas/dengue" target="_blank" rel="noopener">OPS/OMS · Dengue</a></li>
+            <li><a href="https://www.paho.org/es/documentos/guia-mensajes-clave-destinados-individuos-familias-comunidad-sobre-acciones-preventivas" target="_blank" rel="noopener">OPS/OMS · Guía de mensajes clave para la prevención</a></li>
+            <li><a href="https://www.cdc.gov/dengue/es/prevention/como-prevenir-el-dengue.html" target="_blank" rel="noopener">CDC · Prevención del dengue</a></li>
+            <li><a href="https://www.cdc.gov/dengue/es/signs-symptoms/sintomas-del-dengue-y-pruebas-de-deteccion.html" target="_blank" rel="noopener">CDC · Síntomas y pruebas</a></li>
+            <li><a href="https://www.dge.gob.pe/sala-situacional-dengue" target="_blank" rel="noopener">CDC Perú/MINSA · Sala situacional de dengue</a></li>
+          </ul>
+          <p class="sources-note">Créditos de imágenes, videos y licencias: <a href="assets/CREDITOS.md">assets/CREDITOS.md</a>.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= REDES ================= -->
+    <section class="social-band" id="redes" aria-labelledby="redes-title">
+      <div class="container social-inner" data-reveal>
+        <div class="social-copy">
+          <p class="eyebrow eyebrow--light"><span class="eyebrow-dot" aria-hidden="true"></span> Redes sociales</p>
+          <h2 id="redes-title">Sigue el proyecto</h2>
+          <p>
+            Publicamos resúmenes, infografías y videos educativos en nuestras redes.
+            Suscríbete al canal y sigue la cuenta para no perderte las novedades.
+          </p>
+          <p class="social-note">
+            <svg class="icon" aria-hidden="true"><use href="#i-alert"></use></svg>
+            <span>Reemplaza los enlaces <code>#</code> por las URL reales del equipo antes de la entrega.</span>
+          </p>
+        </div>
+
+        <div class="social-actions">
+          <a class="social-btn social-btn--youtube" href="#" data-placeholder="YouTube">
+            <svg class="icon" aria-hidden="true"><use href="#i-youtube"></use></svg>
+            <span><small>Canal de</small><strong>YouTube</strong></span>
+            <svg class="icon social-arrow" aria-hidden="true"><use href="#i-external"></use></svg>
+          </a>
+          <a class="social-btn social-btn--tiktok" href="#" data-placeholder="TikTok">
+            <svg class="icon" aria-hidden="true"><use href="#i-tiktok"></use></svg>
+            <span><small>Perfil de</small><strong>TikTok</strong></span>
+            <svg class="icon social-arrow" aria-hidden="true"><use href="#i-external"></use></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="brand brand--footer" href="#inicio">
+          <img src="assets/img/logo.svg" alt="" width="42" height="42">
+          <span class="brand-text">
+            <strong>Medicina Humana</strong>
+            <small>Dengue en Piura · Unidad II</small>
+          </span>
+        </a>
+        <p>
+          Proyecto académico del curso de Recursos Digitales. Contenido educativo sobre
+          dengue, prevención y salud pública en Piura, con fuentes oficiales.
+        </p>
+      </div>
+
+      <nav class="footer-col" aria-label="Recursos del sitio">
+        <h3>Recursos</h3>
+        <ul>
+          <li><a href="#galeria">Galería de fotos</a></li>
+          <li><a href="#videos">Videos oficiales</a></li>
+          <li><a href="#podcast">Audios educativos</a></li>
+          <li><a href="#infografias">Infografías</a></li>
+          <li><a href="#descargas">Centro de descargas</a></li>
+        </ul>
+      </nav>
+
+      <nav class="footer-col" aria-label="Participación">
+        <h3>Participa</h3>
+        <ul>
+          <li><a href="#chat">Chat académico</a></li>
+          <li><a href="#foro">Foro de discusión</a></li>
+          <li><a href="#redes">YouTube y TikTok</a></li>
+          <li><a href="README.md">README del proyecto</a></li>
+        </ul>
+      </nav>
+
+      <div class="footer-col">
+        <h3>Equipo</h3>
+        <ul class="team-list">
+          <li>[Nombre del integrante 1]</li>
+          <li>[Nombre del integrante 2]</li>
+          <li>[Nombre del integrante 3]</li>
+        </ul>
+        <p class="footer-credit">Curso: Recursos Digitales · Semana 15</p>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>© <span id="current-year">2026</span> Medicina Humana · Proyecto académico de la Unidad II.</p>
+      <p>Contenido con fines educativos. No sustituye la atención médica profesional.</p>
+    </div>
+  </footer>
+
+  <!-- ================= LIGHTBOX ================= -->
+  <div class="modal" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-caption" aria-hidden="true">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="lightbox-panel" role="document">
+      <button class="modal-close" type="button" data-close-modal aria-label="Cerrar visor">
+        <svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg>
+      </button>
+      <button class="lightbox-nav lightbox-nav--prev" type="button" id="lightbox-prev" aria-label="Imagen anterior">
+        <svg class="icon" aria-hidden="true"><use href="#i-chevron-left"></use></svg>
+      </button>
+      <figure class="lightbox-figure">
+        <img id="lightbox-img" src="" alt="">
+        <figcaption id="lightbox-caption"></figcaption>
+      </figure>
+      <button class="lightbox-nav lightbox-nav--next" type="button" id="lightbox-next" aria-label="Imagen siguiente">
+        <svg class="icon" aria-hidden="true"><use href="#i-chevron-right"></use></svg>
+      </button>
+      <p class="lightbox-counter" id="lightbox-counter" aria-hidden="true"></p>
+    </div>
+  </div>
+
+  <!-- ================= PDF MODAL ================= -->
+  <div class="modal" id="pdf-modal" role="dialog" aria-modal="true" aria-labelledby="pdf-modal-title" aria-hidden="true">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="pdf-panel" role="document">
+      <div class="pdf-toolbar">
+        <div>
+          <p class="pdf-toolbar-kicker">Vista previa · Acceso libre</p>
+          <h2 id="pdf-modal-title">Documento</h2>
+        </div>
+        <div class="pdf-toolbar-actions">
+          <a class="btn btn-ghost btn-sm" id="pdf-open" href="#" target="_blank" rel="noopener">
+            <svg class="icon" aria-hidden="true"><use href="#i-external"></use></svg>
+            Abrir
+          </a>
+          <a class="btn btn-primary btn-sm" id="pdf-download" href="#" download>
+            <svg class="icon" aria-hidden="true"><use href="#i-download"></use></svg>
+            Descargar
+          </a>
+          <button class="modal-close modal-close--inline" type="button" data-close-modal aria-label="Cerrar visor de PDF">
+            <svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg>
+          </button>
+        </div>
+      </div>
+      <div class="pdf-body">
+        <iframe id="pdf-frame" title="Vista previa del documento PDF" src="about:blank"></iframe>
+        <p class="pdf-fallback">
+          ¿No se muestra el documento? <a id="pdf-fallback-link" href="#" target="_blank" rel="noopener">Ábrelo en una nueva pestaña</a>.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ================= TOAST ================= -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Volver arriba -->
+  <button class="back-to-top" type="button" id="back-to-top" aria-label="Volver arriba">
+    <svg class="icon" aria-hidden="true"><use href="#i-chevron-left"></use></svg>
+  </button>
+
+  <script>
+/* --- main.js --- */
+/* =========================================================
+   main.js — Interacción general del sitio
+   ========================================================= */
+(() => {
+  "use strict";
+
+  const $ = (selector, context = document) => context.querySelector(selector);
+  const $$ = (selector, context = document) =>
+    Array.from(context.querySelectorAll(selector));
+
+  const prefersReducedMotion = window.matchMedia(
+    "(prefers-reduced-motion: reduce)"
+  ).matches;
+
+  /* ---------- Header, progreso y botón superior ---------- */
+  const header = $(".site-header");
+  const progressBar = $("#scroll-progress-bar");
+  const backToTop = $("#back-to-top");
+  let ticking = false;
+
+  function updateScrollUI() {
+    const y = window.scrollY;
+    header.classList.toggle("is-scrolled", y > 8);
+
+    const max = document.documentElement.scrollHeight - window.innerHeight;
+    if (progressBar) {
+      progressBar.style.width = `${max > 0 ? (y / max) * 100 : 0}%`;
+    }
+    if (backToTop) {
+      backToTop.classList.toggle("is-visible", y > 620);
+    }
+    ticking = false;
+  }
+
+  window.addEventListener(
+    "scroll",
+    () => {
+      if (!ticking) {
+        ticking = true;
+        window.requestAnimationFrame(updateScrollUI);
+      }
+    },
+    { passive: true }
+  );
+  updateScrollUI();
+
+  if (backToTop) {
+    backToTop.addEventListener("click", () => {
+      window.scrollTo({
+        top: 0,
+        behavior: prefersReducedMotion ? "auto" : "smooth",
+      });
+    });
+  }
+
+  /* ---------- Menú móvil ---------- */
+  const navToggle = $(".nav-toggle");
+  const navEl = $("#menu-principal");
+
+  function openNav() {
+    header.classList.add("nav-open");
+    navToggle.setAttribute("aria-expanded", "true");
+    navToggle.setAttribute("aria-label", "Cerrar menú de navegación");
+    document.body.classList.add("no-scroll");
+  }
+
+  function closeNav() {
+    header.classList.remove("nav-open");
+    navToggle.setAttribute("aria-expanded", "false");
+    navToggle.setAttribute("aria-label", "Abrir menú de navegación");
+    document.body.classList.remove("no-scroll");
+  }
+
+  if (navToggle && navEl) {
+    navToggle.addEventListener("click", () => {
+      header.classList.contains("nav-open") ? closeNav() : openNav();
+    });
+
+    $$("a", navEl).forEach((link) =>
+      link.addEventListener("click", () => {
+        if (header.classList.contains("nav-open")) closeNav();
+      })
+    );
+
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape" && header.classList.contains("nav-open")) {
+        closeNav();
+        navToggle.focus();
+      }
+    });
+
+    window.addEventListener("resize", () => {
+      if (window.innerWidth > 1020 && header.classList.contains("nav-open")) {
+        closeNav();
+      }
+    });
+  }
+
+  /* ---------- Enlace activo según la sección visible ---------- */
+  const navLinks = $$(".nav-list a");
+  const linkById = new Map(
+    navLinks.map((link) => [link.getAttribute("href").slice(1), link])
+  );
+  const watchedSections = $$("main section[id]");
+
+  if ("IntersectionObserver" in window && watchedSections.length) {
+    const spy = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (!entry.isIntersecting) return;
+          const activeLink = linkById.get(entry.target.id);
+          navLinks.forEach((link) => {
+            const active = link === activeLink;
+            link.classList.toggle("is-active", active);
+            if (active) {
+              link.setAttribute("aria-current", "true");
+            } else {
+              link.removeAttribute("aria-current");
+            }
+          });
+        });
+      },
+      { rootMargin: "-42% 0px -52% 0px", threshold: 0 }
+    );
+    watchedSections.forEach((section) => spy.observe(section));
+  }
+
+  /* ---------- Animaciones de entrada ---------- */
+  const revealEls = $$("[data-reveal]");
+  if ("IntersectionObserver" in window && !prefersReducedMotion) {
+    const revealObserver = new IntersectionObserver(
+      (entries, observer) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("is-visible");
+            observer.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.1, rootMargin: "0px 0px -36px 0px" }
+    );
+    revealEls.forEach((el) => revealObserver.observe(el));
+  } else {
+    revealEls.forEach((el) => el.classList.add("is-visible"));
+  }
+
+  /* ---------- Toast ---------- */
+  const toast = $("#toast");
+  let toastTimer = null;
+
+  function showToast(message) {
+    if (!toast) return;
+    toast.textContent = message;
+    toast.classList.add("is-show");
+    window.clearTimeout(toastTimer);
+    toastTimer = window.setTimeout(() => {
+      toast.classList.remove("is-show");
+    }, 4200);
+  }
+
+  // API compartida con chat.js y foro.js
+  window.MedicinaUI = { showToast };
+
+  /* ---------- Utilidades de modales ---------- */
+  const lastFocus = new WeakMap();
+
+  function focusableIn(modal) {
+    return $$(
+      'a[href], button:not([disabled]), iframe, input:not([disabled]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])',
+      modal
+    ).filter((el) => el.offsetParent !== null);
+  }
+
+  function openModal(modal, initialFocus) {
+    if (!modal) return;
+    lastFocus.set(modal, document.activeElement);
+    modal.classList.add("is-open");
+    modal.setAttribute("aria-hidden", "false");
+    document.body.classList.add("no-scroll");
+    const target = initialFocus || focusableIn(modal)[0] || modal;
+    window.setTimeout(() => target.focus(), 30);
+  }
+
+  function closeModal(modal) {
+    if (!modal) return;
+    modal.classList.remove("is-open");
+    modal.setAttribute("aria-hidden", "true");
+    if (!document.querySelector(".modal.is-open")) {
+      document.body.classList.remove("no-scroll");
+    }
+    const previous = lastFocus.get(modal);
+    if (previous && typeof previous.focus === "function") {
+      previous.focus();
+    }
+  }
+
+  function trapFocus(event, modal) {
+    if (event.key !== "Tab") return;
+    const focusables = focusableIn(modal);
+    if (!focusables.length) return;
+    const first = focusables[0];
+    const last = focusables[focusables.length - 1];
+
+    if (event.shiftKey && document.activeElement === first) {
+      event.preventDefault();
+      last.focus();
+    } else if (!event.shiftKey && document.activeElement === last) {
+      event.preventDefault();
+      first.focus();
+    }
+  }
+
+  /* ---------- Galería: filtros ---------- */
+  const galleryItems = $$(".gallery-item");
+  const galleryCount = $("#gallery-count");
+  const galleryFilterButtons = $$("[data-filter]");
+
+  galleryFilterButtons.forEach((button) => {
+    button.addEventListener("click", () => {
+      const filter = button.dataset.filter;
+      galleryFilterButtons.forEach((btn) => {
+        const active = btn === button;
+        btn.classList.toggle("is-active", active);
+        btn.setAttribute("aria-pressed", String(active));
+      });
+
+      let visible = 0;
+      galleryItems.forEach((item) => {
+        const show = filter === "all" || item.dataset.category === filter;
+        item.classList.toggle("is-hidden", !show);
+        if (show) visible += 1;
+      });
+
+      if (galleryCount) {
+        galleryCount.textContent = `${visible} ${visible === 1 ? "imagen" : "imágenes"}`;
+      }
+    });
+  });
+
+  /* ---------- Lightbox (galería e infografías) ---------- */
+  const lightbox = $("#lightbox");
+  const lightboxImg = $("#lightbox-img");
+  const lightboxCaption = $("#lightbox-caption");
+  const lightboxCounter = $("#lightbox-counter");
+  const lightboxPrev = $("#lightbox-prev");
+  const lightboxNext = $("#lightbox-next");
+  const lightboxClose = $(".lightbox-panel .modal-close");
+
+  let lightboxItems = [];
+  let lightboxIndex = 0;
+
+  function renderLightbox() {
+    const item = lightboxItems[lightboxIndex];
+    if (!item) return;
+    lightboxImg.src = item.src;
+    lightboxImg.alt = item.alt;
+    lightboxCaption.textContent = item.caption;
+    lightboxCounter.textContent = `${lightboxIndex + 1} / ${lightboxItems.length}`;
+    const multiple = lightboxItems.length > 1;
+    lightboxPrev.hidden = !multiple;
+    lightboxNext.hidden = !multiple;
+  }
+
+  function stepLightbox(direction) {
+    if (lightboxItems.length < 2) return;
+    lightboxIndex =
+      (lightboxIndex + direction + lightboxItems.length) % lightboxItems.length;
+    renderLightbox();
+  }
+
+  function collectGroup(group, clicked) {
+    const buttons = $$(`[data-lightbox-group="${group}"]`).filter(
+      (btn) => !btn.closest(".gallery-item.is-hidden")
+    );
+    lightboxItems = buttons.map((btn) => {
+      const img = $("img", btn);
+      return {
+        src: img.getAttribute("src"),
+        alt: img.getAttribute("alt") || "",
+        caption: btn.dataset.caption || "",
+      };
+    });
+    lightboxIndex = Math.max(0, buttons.indexOf(clicked));
+  }
+
+  $$("[data-lightbox-group]").forEach((button) => {
+    button.addEventListener("click", () => {
+      collectGroup(button.dataset.lightboxGroup, button);
+      renderLightbox();
+      openModal(lightbox, lightboxClose);
+    });
+  });
+
+  lightboxPrev?.addEventListener("click", () => stepLightbox(-1));
+  lightboxNext?.addEventListener("click", () => stepLightbox(1));
+
+  if (lightbox) {
+    $$("[data-close-modal]", lightbox).forEach((el) =>
+      el.addEventListener("click", () => closeModal(lightbox))
+    );
+
+    lightbox.addEventListener("keydown", (event) => {
+      if (event.key === "ArrowLeft") stepLightbox(-1);
+      if (event.key === "ArrowRight") stepLightbox(1);
+      trapFocus(event, lightbox);
+    });
+
+    lightbox.addEventListener("click", (event) => {
+      if (event.target === lightbox) closeModal(lightbox);
+    });
+  }
+
+  /* ---------- Video: lista de reproducción (YouTube oficial) ---------- */
+  const featuredVideo = $("#featured-video");
+  const featuredTitle = $("#featured-video-title");
+  const featuredDesc = $("#featured-video-desc");
+  const videoPlayButton = $("#video-fullscreen");
+
+  function youtubeSrc(id, autoplay = false) {
+    const params = new URLSearchParams({ rel: "0", hl: "es" });
+    if (autoplay) params.set("autoplay", "1");
+    return `https://www.youtube-nocookie.com/embed/${id}?${params.toString()}`;
+  }
+
+  function loadYoutubeCard(card) {
+    if (!featuredVideo || !card) return;
+    const id = card.dataset.youtube;
+    if (!id) return;
+
+    $$(".video-card").forEach((c) => c.classList.remove("is-active"));
+    card.classList.add("is-active");
+
+    featuredVideo.src = youtubeSrc(id, true);
+    featuredVideo.setAttribute("title", `${card.dataset.title} — OPS/OMS`);
+
+    if (featuredTitle) featuredTitle.textContent = card.dataset.title;
+    if (featuredDesc) featuredDesc.textContent = card.dataset.desc;
+
+    featuredVideo.scrollIntoView({
+      behavior: prefersReducedMotion ? "auto" : "smooth",
+      block: "center",
+    });
+  }
+
+  $$(".video-card").forEach((card) => {
+    card.addEventListener("click", () => loadYoutubeCard(card));
+  });
+
+  if (videoPlayButton && featuredVideo) {
+    videoPlayButton.addEventListener("click", () => {
+      const activeCard = $(".video-card.is-active") || $(".video-card");
+      if (activeCard) loadYoutubeCard(activeCard);
+    });
+  }
+
+  /* ---------- Audio: lista de reproducción ---------- */
+  const audioPlayer = $("#audio-player");
+  const audioCover = $("#audio-cover-img");
+  const audioKicker = $("#audio-kicker");
+  const audioTitle = $("#audio-title");
+  const audioDesc = $("#audio-desc");
+  const audioVisual = $("#audio-visual");
+  const audioTracks = $$(".audio-track");
+
+  function setAudioPlayingState(isPlaying) {
+    if (audioVisual) audioVisual.classList.toggle("is-playing", isPlaying);
+    audioTracks.forEach((track) => {
+      track.classList.toggle(
+        "is-playing",
+        isPlaying && track.classList.contains("is-active")
+      );
+    });
+  }
+
+  audioTracks.forEach((track) => {
+    track.addEventListener("click", () => {
+      if (!audioPlayer) return;
+      audioTracks.forEach((t) => t.classList.remove("is-active"));
+      track.classList.add("is-active");
+
+      audioPlayer.pause();
+      audioPlayer.src = track.dataset.src;
+      audioPlayer.load();
+      if (audioCover) audioCover.src = track.dataset.cover;
+      if (audioKicker) audioKicker.textContent = track.dataset.kicker;
+      if (audioTitle) audioTitle.textContent = track.dataset.title;
+      if (audioDesc) audioDesc.textContent = track.dataset.desc;
+
+      const play = audioPlayer.play();
+      if (play && typeof play.catch === "function") play.catch(() => {});
+    });
+  });
+
+  if (audioPlayer) {
+    audioPlayer.addEventListener("play", () => setAudioPlayingState(true));
+    audioPlayer.addEventListener("pause", () => setAudioPlayingState(false));
+    audioPlayer.addEventListener("ended", () => setAudioPlayingState(false));
+  }
+
+  /* ---------- Visor de PDF ---------- */
+  const pdfModal = $("#pdf-modal");
+  const pdfFrame = $("#pdf-frame");
+  const pdfTitle = $("#pdf-modal-title");
+  const pdfOpen = $("#pdf-open");
+  const pdfDownload = $("#pdf-download");
+  const pdfFallback = $("#pdf-fallback-link");
+  const pdfClose = $(".pdf-panel .modal-close");
+
+  $$("[data-pdf]").forEach((button) => {
+    button.addEventListener("click", () => {
+      const src = button.dataset.pdf;
+      const title = button.dataset.pdfTitle || "Documento";
+
+      if (pdfTitle) pdfTitle.textContent = title;
+      if (pdfFrame) pdfFrame.src = src;
+      [pdfOpen, pdfFallback].forEach((link) => {
+        if (link) link.href = src;
+      });
+      if (pdfDownload) {
+        pdfDownload.href = src;
+        pdfDownload.setAttribute("download", src.split("/").pop());
+      }
+
+      openModal(pdfModal, pdfClose);
+    });
+  });
+
+  if (pdfModal) {
+    $$("[data-close-modal]", pdfModal).forEach((el) =>
+      el.addEventListener("click", () => {
+        closeModal(pdfModal);
+        if (pdfFrame) pdfFrame.src = "about:blank";
+      })
+    );
+
+    pdfModal.addEventListener("keydown", (event) => trapFocus(event, pdfModal));
+    pdfModal.addEventListener("click", (event) => {
+      if (event.target === pdfModal) {
+        closeModal(pdfModal);
+        if (pdfFrame) pdfFrame.src = "about:blank";
+      }
+    });
+  }
+
+  /* ---------- Cierre global con Escape ---------- */
+  document.addEventListener("keydown", (event) => {
+    if (event.key !== "Escape") return;
+    if (lightbox?.classList.contains("is-open")) {
+      closeModal(lightbox);
+    }
+    if (pdfModal?.classList.contains("is-open")) {
+      closeModal(pdfModal);
+      if (pdfFrame) pdfFrame.src = "about:blank";
+    }
+  });
+
+  /* ---------- Enlaces de redes pendientes ---------- */
+  $$("[data-placeholder]").forEach((link) => {
+    link.addEventListener("click", (event) => {
+      if (link.getAttribute("href") === "#") {
+        event.preventDefault();
+        showToast(
+          `Actualiza la URL real de ${link.dataset.placeholder} en index.html antes de la entrega.`
+        );
+      }
+    });
+  });
+
+  /* ---------- Año actual ---------- */
+  const yearEl = $("#current-year");
+  if (yearEl) yearEl.textContent = String(new Date().getFullYear());
+})();
+
+  </script>
+  <script>
+/* --- chat.js --- */
+/* =========================================================
+   chat.js — Chat académico simulado sobre dengue (persistencia local)
+   ========================================================= */
+(() => {
+  "use strict";
+
+  const STORAGE_KEY = "medicina.chat.dengue.v1";
+  const MAX_MESSAGES = 60;
+
+  const messagesEl = document.getElementById("chat-messages");
+  const form = document.getElementById("chat-form");
+  const input = document.getElementById("chat-input");
+  const clearBtn = document.getElementById("chat-clear");
+  const quickWrap = document.getElementById("chat-quick");
+  const sendBtn = form ? form.querySelector('button[type="submit"]') : null;
+
+  if (!messagesEl || !form || !input) return;
+
+  const welcomeMessage = {
+    role: "bot",
+    text:
+      "¡Hola! Soy el asistente de dengue de Medicina Humana. 👋\n" +
+      "Puedo orientarte sobre criaderos, signos de alarma, protección personal, agua segura y los recursos del sitio.\n" +
+      "Prueba con: criaderos, signos de alarma, repelente, lluvias en Piura o descargas.\n" +
+      "Si hay signos de alarma, acude al establecimiento de salud más cercano.",
+    time: Date.now(),
+  };
+
+  const knowledge = [
+    {
+      keys: [
+        "criadero",
+        "criaderos",
+        "agua estancada",
+        "balde",
+        "tanque",
+        "cisterna",
+        "llanta",
+        "maceta",
+        "lava",
+        "tapa",
+        "voltea",
+        "tira",
+        "prevencion",
+        "prevenir",
+      ],
+      answer:
+        "Los criaderos son recipientes con agua estancada donde el Aedes aegypti pone sus huevos. Pueden ser tanques, baldes, cisternas, macetas, llantas o botellas.\n" +
+        "Aplica cuatro pasos:\n" +
+        "• Lava: cepilla las paredes internas de los recipientes; los huevos quedan adheridos.\n" +
+        "• Tapa: cubre bien todos los depósitos de agua.\n" +
+        "• Voltea: guarda boca abajo lo que no estés usando.\n" +
+        "• Tira: desecha llantas, latas y objetos que acumulen agua.\n" +
+        "Revisa tu patio, azotea y jardín cada semana, sobre todo después de las lluvias.",
+    },
+    {
+      keys: [
+        "sintoma",
+        "sintomas",
+        "fiebre",
+        "dolor de cabeza",
+        "dolor detras de los ojos",
+        "sarpullido",
+        "dolor muscular",
+        "articulaciones",
+        "malestar",
+      ],
+      answer:
+        "El dengue puede causar fiebre alta, dolor de cabeza, dolor detrás de los ojos, dolores musculares y articulares, náuseas y sarpullido.\n" +
+        "Muchas personas tienen síntomas leves o no presentan síntomas. Si tienes fiebre y malestar, acude al establecimiento de salud para una evaluación.\n" +
+        "No te automediques y vigila la aparición de signos de alarma, especialmente cuando la fiebre comienza a bajar.",
+    },
+    {
+      keys: [
+        "alarma",
+        "sangrado",
+        "vomito",
+        "vomitos",
+        "dolor abdominal",
+        "somnolencia",
+        "irritabilidad",
+        "confusion",
+        "dificultad para respirar",
+        "orina",
+      ],
+      answer:
+        "Los signos de alarma del dengue incluyen dolor abdominal intenso y continuo, vómitos persistentes, sangrado de encías, nariz o piel, somnolencia, irritabilidad o confusión, dificultad para respirar, piel fría y sudorosa, y disminución de la orina.\n" +
+        "Si presentas uno o más de estos signos, acude de inmediato al servicio de emergencia o al establecimiento de salud más cercano.\n" +
+        "No esperes a que la fiebre baje: la fase crítica puede comenzar justo cuando la temperatura desciende.",
+    },
+    {
+      keys: [
+        "repelente",
+        "mosquitero",
+        "malla",
+        "ropa",
+        "proteccion",
+        "protegerme",
+        "picadura",
+        "picaduras",
+      ],
+      answer:
+        "Para protegerte de las picaduras del Aedes aegypti:\n" +
+        "• Usa repelente según la indicación del producto y renuévalo si corresponde.\n" +
+        "• Usa ropa de manga larga y colores claros, sobre todo al amanecer y al atardecer.\n" +
+        "• Instala mallas en puertas y ventanas.\n" +
+        "• Usa mosquitero si duermes al aire libre.\n" +
+        "• Elimina los criaderos de tu casa y participa en las limpiezas de tu barrio.",
+    },
+    {
+      keys: ["fumigacion", "fumigar", "insecticida", "fumigador"],
+      answer:
+        "La fumigación elimina mosquitos adultos, pero no los huevos ni las larvas que están en los recipientes.\n" +
+        "Por eso, la base del control es eliminar los criaderos: lava, tapa, voltea y tira. La fumigación debe ser indicada y coordinada por la autoridad de salud, no reemplaza la limpieza de tu casa.",
+    },
+    {
+      keys: [
+        "paracetamol",
+        "ibuprofeno",
+        "aspirina",
+        "medicamento",
+        "automedic",
+        "antibiotico",
+        "pastilla",
+        "antiinflamatorio",
+      ],
+      answer:
+        "El dengue es causado por un virus, así que los antibióticos no sirven. No existe un antiviral específico: el manejo se basa en hidratación, reposo y control de la fiebre.\n" +
+        "Si tienes fiebre, usa paracetamol solo según la indicación de un profesional de salud.\n" +
+        "No uses aspirina, ibuprofeno ni otros antiinflamatorios sin indicación médica, porque pueden aumentar el riesgo de sangrado.\n" +
+        "Si hay signos de alarma, acude de inmediato a emergencia.",
+    },
+    {
+      keys: [
+        "embarazo",
+        "embarazada",
+        "niño",
+        "niña",
+        "bebe",
+        "adulto mayor",
+        "diabetes",
+        "hipertension",
+        "riesgo",
+      ],
+      answer:
+        "Requieren especial atención las personas embarazadas, los niños y niñas pequeños, los adultos mayores y las personas con enfermedades crónicas como diabetes o hipertensión.\n" +
+        "En estos grupos, el dengue puede complicarse con más facilidad. Acude temprano al establecimiento de salud y no esperes a que aparezcan signos de alarma.",
+    },
+    {
+      keys: [
+        "contagio",
+        "contagia",
+        "contagioso",
+        "transmision",
+        "persona a persona",
+        "mosquito",
+        "aedes",
+        "pica",
+      ],
+      answer:
+        "El dengue se transmite por la picadura de un mosquito Aedes aegypti infectado. No se transmite de persona a persona, ni por el agua o los alimentos.\n" +
+        "El mosquito pica principalmente durante el día y se reproduce en agua limpia y estancada. Por eso, eliminar los criaderos y protegerse de las picaduras son las medidas más importantes.",
+    },
+    {
+      keys: [
+        "piura",
+        "lluvia",
+        "lluvias",
+        "inundacion",
+        "el niño",
+        "fenomeno",
+        "temporada",
+      ],
+      answer:
+        "En Piura, las lluvias intensas y el agua que se almacena en tanques, baldes y cisternas aumentan el riesgo de criaderos.\n" +
+        "Antes de la lluvia: limpia canaletas, techos y patios; guarda recipientes bajo techo; tapa los tanques.\n" +
+        "Durante la lluvia: evita acumular agua y no arrojes basura a las calles.\n" +
+        "Después de la lluvia: vacía, cepilla y seca los recipientes; organiza una limpieza con tu barrio.\n" +
+        "Puedes consultar la sala situacional oficial del CDC Perú/MINSA para información actualizada.",
+    },
+    {
+      keys: ["agua segura", "agua de consumo", "tomar agua", "hervir", "cloro", "desinfectar"],
+      answer:
+        "El agua de consumo debe guardarse en recipientes limpios, tapados y exclusivos para bebida.\n" +
+        "Lava y seca los recipientes antes de reutilizarlos. No uses el mismo balde para limpiar el patio y para almacenar agua de bebida.\n" +
+        "Sigue las indicaciones de tu establecimiento de salud o de la autoridad local para hervir, filtrar o desinfectar el agua. Evita almacenarla más tiempo del necesario.",
+    },
+    {
+      keys: ["pdf", "descarg", "documento", "material", "guia"],
+      answer:
+        "El centro de descargas tiene tres PDF de acceso libre, sin registro:\n" +
+        "• Guía de prevención del dengue en Piura.\n" +
+        "• Signos de alarma y atención oportuna.\n" +
+        "• Agua segura y control de criaderos.\n" +
+        "En la sección Descargas puedes verlos en el navegador o descargarlos con el botón correspondiente.",
+    },
+    {
+      keys: ["foro", "comentar", "publicar", "debate", "discusion"],
+      answer:
+        "En el foro puedes crear una publicación con tu nombre, elegir una categoría y escribir tu mensaje. También puedes responder y dar \"Me gusta\" a otras publicaciones.\n" +
+        "Las publicaciones se guardan en tu navegador (localStorage), así que son una simulación académica del foro.",
+    },
+    {
+      keys: ["video", "youtube", "podcast", "audio", "reproductor"],
+      answer:
+        "La sección de videos incluye dos videos oficiales de la OPS/OMS incrustados desde YouTube: \"Signos de alarma del dengue\" y \"Dengue: cuidados en casa\".\n" +
+        "La sección de audio tiene dos narraciones educativas del equipo, con transcripción resumida. Puedes cambiar de contenido desde las listas de reproducción sin salir de la página.",
+    },
+    {
+      keys: ["vacuna", "vacunacion", "vacunarme"],
+      answer:
+        "La vacunación contra el dengue, cuando está indicada, debe ser recomendada por un profesional de salud según la edad, el lugar y los antecedentes de la persona.\n" +
+        "La vacuna no reemplaza las medidas de prevención: eliminar criaderos y protegerse de las picaduras sigue siendo fundamental. Consulta en tu establecimiento de salud si necesitas más información.",
+    },
+    {
+      keys: ["emergencia", "samu", "106", "urgencia", "desmayo", "convulsion"],
+      answer:
+        "Si hay dificultad para respirar, sangrado abundante, desmayo o convulsiones, acude al servicio de emergencia más cercano o llama al SAMU (106) según tu localidad.\n" +
+        "No esperes a que la fiebre baje si aparecen signos de alarma. Acude acompañado si te sientes mareado, débil o confundido.",
+    },
+    {
+      keys: ["hola", "buenas", "buenos dias", "buenas tardes", "buenas noches"],
+      answer:
+        "¡Hola! ¿Sobre qué tema quieres conversar? Puedo ayudarte con criaderos, signos de alarma, protección personal, agua segura, lluvias en Piura, descargas o el foro.",
+    },
+    {
+      keys: ["gracias", "muchas gracias"],
+      answer:
+        "¡De nada! Recuerda que esta información es educativa y no reemplaza una consulta médica. ¿Quieres explorar otro tema?",
+    },
+    {
+      keys: ["quien eres", "que eres", "asistente", "robot", "bot"],
+      answer:
+        "Soy un asistente académico simulado del proyecto de Medicina Humana. Respondo con información general sobre dengue, prevención y los recursos del sitio.\n" +
+        "No soy un profesional de la salud ni reemplazo una consulta médica. Si hay signos de alarma, acude al establecimiento de salud más cercano.",
+    },
+    {
+      keys: ["que es el dengue", "dengue"],
+      answer:
+        "El dengue es una enfermedad viral transmitida por la picadura del mosquito Aedes aegypti. Puede causar fiebre, dolor de cabeza, dolor detrás de los ojos, dolores musculares y sarpullido.\n" +
+        "La mayoría de las personas se recupera con hidratación y reposo, pero algunas pueden presentar signos de alarma que requieren atención inmediata.\n" +
+        "La prevención se basa en eliminar criaderos y protegerse de las picaduras.",
+    },
+  ];
+
+  function normalize(text) {
+    return text
+      .toLowerCase()
+      .normalize("NFD")
+      .replace(/[\u0300-\u036f]/g, "");
+  }
+
+  function getBotAnswer(text) {
+    const normalized = normalize(text);
+    const found = knowledge.find((entry) =>
+      entry.keys.some((key) => normalized.includes(key))
+    );
+    if (found) return found.answer;
+    return (
+      "No encontré una respuesta específica para esa consulta, pero puedo orientarte sobre:\n" +
+      "• Criaderos y prevención en casa.\n" +
+      "• Signos de alarma del dengue.\n" +
+      "• Protección personal y repelente.\n" +
+      "• Agua segura y lluvias en Piura.\n" +
+      "• PDF, foro, videos y audios.\n" +
+      "Prueba reformulando la pregunta o elige un tema del panel.\n" +
+      "Si hay signos de alarma, acude al establecimiento de salud más cercano."
+    );
+  }
+
+  /* ---------- Persistencia ---------- */
+  function loadMessages() {
+    try {
+      const raw = window.localStorage.getItem(STORAGE_KEY);
+      if (!raw) return [welcomeMessage];
+      const parsed = JSON.parse(raw);
+      if (!Array.isArray(parsed) || !parsed.length) return [welcomeMessage];
+      return parsed
+        .filter((m) => m && typeof m.text === "string")
+        .slice(-MAX_MESSAGES)
+        .map((m) => ({
+          role: m.role === "user" ? "user" : "bot",
+          text: m.text,
+          time: Number(m.time) || Date.now(),
+        }));
+    } catch (error) {
+      return [welcomeMessage];
+    }
+  }
+
+  function saveMessages() {
+    try {
+      window.localStorage.setItem(
+        STORAGE_KEY,
+        JSON.stringify(messages.slice(-MAX_MESSAGES))
+      );
+    } catch (error) {
+      /* Almacenamiento no disponible: el chat sigue funcionando en memoria. */
+    }
+  }
+
+  let messages = loadMessages();
+
+  /* ---------- Render ---------- */
+  function formatTime(timestamp) {
+    try {
+      return new Intl.DateTimeFormat("es", {
+        hour: "2-digit",
+        minute: "2-digit",
+      }).format(new Date(timestamp));
+    } catch (error) {
+      return "";
+    }
+  }
+
+  function buildMessageElement(message) {
+    const wrapper = document.createElement("div");
+    wrapper.className = `msg msg--${message.role === "user" ? "user" : "bot"}`;
+
+    if (message.role !== "user") {
+      const avatar = document.createElement("img");
+      avatar.className = "msg-avatar";
+      avatar.src = "assets/img/avatar-asesor.svg";
+      avatar.alt = "";
+      avatar.width = 30;
+      avatar.height = 30;
+      wrapper.appendChild(avatar);
+    }
+
+    const bubble = document.createElement("div");
+    bubble.className = "msg-bubble";
+
+    const text = document.createElement("span");
+    text.textContent = message.text;
+    bubble.appendChild(text);
+
+    const time = document.createElement("span");
+    time.className = "msg-time";
+    time.textContent = formatTime(message.time);
+    bubble.appendChild(time);
+
+    wrapper.appendChild(bubble);
+    return wrapper;
+  }
+
+  function scrollToBottom() {
+    messagesEl.scrollTop = messagesEl.scrollHeight;
+  }
+
+  function renderAll() {
+    messagesEl.textContent = "";
+    messages.forEach((message) =>
+      messagesEl.appendChild(buildMessageElement(message))
+    );
+    scrollToBottom();
+  }
+
+  function appendMessage(message, persist = true) {
+    messages.push(message);
+    if (messages.length > MAX_MESSAGES) {
+      messages = messages.slice(-MAX_MESSAGES);
+    }
+    messagesEl.appendChild(buildMessageElement(message));
+    scrollToBottom();
+    if (persist) saveMessages();
+  }
+
+  /* ---------- Indicador de escritura ---------- */
+  let typingEl = null;
+
+  function showTyping() {
+    if (typingEl) return;
+    typingEl = document.createElement("div");
+    typingEl.className = "msg msg--bot";
+
+    const avatar = document.createElement("img");
+    avatar.className = "msg-avatar";
+    avatar.src = "assets/img/avatar-asesor.svg";
+    avatar.alt = "";
+    avatar.width = 30;
+    avatar.height = 30;
+
+    const bubble = document.createElement("div");
+    bubble.className = "msg-bubble typing";
+    bubble.setAttribute("aria-label", "El asistente está escribiendo");
+    bubble.innerHTML = "<i></i><i></i><i></i>";
+
+    typingEl.appendChild(avatar);
+    typingEl.appendChild(bubble);
+    messagesEl.appendChild(typingEl);
+    scrollToBottom();
+  }
+
+  function hideTyping() {
+    if (typingEl && typingEl.parentNode) typingEl.parentNode.removeChild(typingEl);
+    typingEl = null;
+  }
+
+  /* ---------- Cola de respuestas ---------- */
+  let isTyping = false;
+  let pendingTimer = null;
+  const queue = [];
+
+  function processQueue() {
+    if (isTyping || !queue.length) return;
+    isTyping = true;
+    const question = queue.shift();
+
+    showTyping();
+    const delay = 650 + Math.min(1000, question.length * 18);
+
+    pendingTimer = window.setTimeout(() => {
+      pendingTimer = null;
+      hideTyping();
+      appendMessage({
+        role: "bot",
+        text: getBotAnswer(question),
+        time: Date.now(),
+      });
+      isTyping = false;
+      processQueue();
+    }, delay);
+  }
+
+  function sendMessage(rawText) {
+    const text = rawText.trim();
+    if (!text) return;
+
+    appendMessage({ role: "user", text, time: Date.now() });
+    queue.push(text);
+    processQueue();
+  }
+
+  /* ---------- Eventos ---------- */
+  form.addEventListener("submit", (event) => {
+    event.preventDefault();
+    sendMessage(input.value);
+    input.value = "";
+    input.style.height = "auto";
+    input.focus();
+  });
+
+  input.addEventListener("keydown", (event) => {
+    if (event.key === "Enter" && !event.shiftKey) {
+      event.preventDefault();
+      form.requestSubmit();
+    }
+  });
+
+  input.addEventListener("input", () => {
+    input.style.height = "auto";
+    input.style.height = `${Math.min(input.scrollHeight, 120)}px`;
+  });
+
+  if (quickWrap) {
+    quickWrap.addEventListener("click", (event) => {
+      const button = event.target.closest("[data-question]");
+      if (!button) return;
+      sendMessage(button.dataset.question);
+    });
+  }
+
+  document.querySelectorAll("[data-topic]").forEach((button) => {
+    button.addEventListener("click", () => {
+      sendMessage(button.dataset.topic);
+      const chatCard = document.querySelector(".chat-card");
+      if (chatCard && window.innerWidth < 1020) {
+        chatCard.scrollIntoView({
+          behavior: "smooth",
+          block: "center",
+        });
+      }
+    });
+  });
+
+  if (clearBtn) {
+    clearBtn.addEventListener("click", () => {
+      const confirmed = window.confirm(
+        "¿Quieres borrar el historial del chat? Esta acción no se puede deshacer."
+      );
+      if (!confirmed) return;
+
+      messages = [{ ...welcomeMessage, time: Date.now() }];
+      queue.length = 0;
+      isTyping = false;
+      if (pendingTimer) {
+        window.clearTimeout(pendingTimer);
+        pendingTimer = null;
+      }
+      hideTyping();
+      saveMessages();
+      renderAll();
+      if (sendBtn) sendBtn.focus();
+      if (window.MedicinaUI?.showToast) {
+        window.MedicinaUI.showToast("Historial del chat borrado.");
+      }
+    });
+  }
+
+  /* ---------- Inicio ---------- */
+  renderAll();
+})();
+
+  </script>
+  <script>
+/* --- foro.js --- */
+/* =========================================================
+   foro.js — Foro de discusión simulado (persistencia local)
+   ========================================================= */
+(() => {
+  "use strict";
+
+  const STORAGE_KEY = "medicina.foro.dengue.v1";
+  const MAX_POSTS = 50;
+
+  const form = document.getElementById("forum-form");
+  const postsEl = document.getElementById("forum-posts");
+  const nameInput = document.getElementById("forum-name");
+  const categorySelect = document.getElementById("forum-category");
+  const messageInput = document.getElementById("forum-message");
+  const counter = document.getElementById("forum-counter");
+  const feedback = document.getElementById("forum-feedback");
+  const sortSelect = document.getElementById("forum-sort");
+  const filterButtons = Array.from(
+    document.querySelectorAll("[data-forum-filter]")
+  );
+
+  if (!form || !postsEl) return;
+
+  const TAG_CLASS = {
+    "Prevención en casa": "tag--green",
+    "Signos de alarma": "tag--coral",
+    "Piura y lluvias": "tag--sky",
+    "Aedes aegypti": "tag--teal",
+    "Salud comunitaria": "tag--indigo",
+    "Vida estudiantil": "tag--rose",
+  };
+
+  const uid = () =>
+    window.crypto && typeof window.crypto.randomUUID === "function"
+      ? window.crypto.randomUUID()
+      : `id-${Date.now()}-${Math.random().toString(16).slice(2)}`;
+
+  const minutesAgo = (minutes) => Date.now() - minutes * 60 * 1000;
+
+  function seedPosts() {
+    return [
+      {
+        id: uid(),
+        name: "Valeria R.",
+        category: "Prevención en casa",
+        text:
+          "¿Cada cuánto deben lavarse los tanques de agua? En mi casa lo hacemos una vez al mes, pero con las lluvias no sé si es suficiente.",
+        createdAt: minutesAgo(95),
+        likes: 5,
+        liked: false,
+        replies: [
+          {
+            id: uid(),
+            name: "Diego M.",
+            text:
+              "La recomendación es revisarlos cada semana y lavarlos con cepillo, sobre todo después de cada lluvia. No basta con cambiar el agua: hay que cepillar las paredes internas.",
+            createdAt: minutesAgo(70),
+          },
+          {
+            id: uid(),
+            name: "Guía académica",
+            text:
+              "Buen aporte. Recuerden tapar bien el tanque y revisar que no haya grietas ni reboses abiertos. Pueden consultar el PDF \"Agua segura y control de criaderos\".",
+            createdAt: minutesAgo(42),
+          },
+        ],
+      },
+      {
+        id: uid(),
+        name: "Diego M.",
+        category: "Signos de alarma",
+        text:
+          "¿Es cierto que la fiebre que baja puede ser señal de alarma? He escuchado que la fase crítica empieza justo cuando baja la temperatura.",
+        createdAt: minutesAgo(260),
+        likes: 7,
+        liked: false,
+        replies: [
+          {
+            id: uid(),
+            name: "Camila T.",
+            text:
+              "Sí. La fase crítica puede comenzar cuando la fiebre baja. Hay que vigilar el dolor abdominal intenso, los vómitos persistentes o cualquier sangrado.",
+            createdAt: minutesAgo(210),
+          },
+          {
+            id: uid(),
+            name: "Guía académica",
+            text:
+              "Exacto. Si aparece cualquier signo de alarma, acudir de inmediato a emergencia. No hay que esperar a que la fiebre vuelva.",
+            createdAt: minutesAgo(180),
+          },
+        ],
+      },
+      {
+        id: uid(),
+        name: "Camila T.",
+        category: "Piura y lluvias",
+        text:
+          "En mi barrio se acumula agua en la calle después de las lluvias. ¿Qué podemos hacer como vecinos para evitar criaderos?",
+        createdAt: minutesAgo(24 * 60 + 40),
+        likes: 4,
+        liked: false,
+        replies: [
+          {
+            id: uid(),
+            name: "Valeria R.",
+            text:
+              "Organizar una jornada de limpieza y coordinar con la junta vecinal para que no queden llantas ni recipientes en la calle.",
+            createdAt: minutesAgo(24 * 60),
+          },
+          {
+            id: uid(),
+            name: "Diego M.",
+            text:
+              "También sirve reportar los puntos críticos a la municipalidad y al centro de salud. La limpieza debe repetirse después de cada lluvia.",
+            createdAt: minutesAgo(20 * 60),
+          },
+        ],
+      },
+      {
+        id: uid(),
+        name: "Lucía P.",
+        category: "Aedes aegypti",
+        text:
+          "¿La fumigación elimina los huevos del mosquito? En mi casa fumigaron, pero siguen apareciendo larvas en un balde.",
+        createdAt: minutesAgo(3 * 24 * 60),
+        likes: 3,
+        liked: false,
+        replies: [
+          {
+            id: uid(),
+            name: "Guía académica",
+            text:
+              "La fumigación elimina mosquitos adultos, pero no los huevos ni las larvas. Hay que lavar, cepillar y tapar los recipientes para cortar el ciclo.",
+            createdAt: minutesAgo(3 * 24 * 60 - 30),
+          },
+          {
+            id: uid(),
+            name: "Diego M.",
+            text:
+              "Revisa el balde y todos los recipientes del patio. Si encuentras larvas, cepilla las paredes internas y déjalos secar al sol.",
+            createdAt: minutesAgo(3 * 24 * 60 - 55),
+          },
+        ],
+      },
+    ];
+  }
+
+  function isValidPost(post) {
+    return (
+      post &&
+      typeof post.id === "string" &&
+      typeof post.name === "string" &&
+      typeof post.category === "string" &&
+      typeof post.text === "string" &&
+      Number.isFinite(post.createdAt)
+    );
+  }
+
+  function loadPosts() {
+    try {
+      const raw = window.localStorage.getItem(STORAGE_KEY);
+      if (!raw) return seedPosts();
+      const parsed = JSON.parse(raw);
+      if (!Array.isArray(parsed) || !parsed.length) return seedPosts();
+      const clean = parsed.filter(isValidPost).map((post) => ({
+        ...post,
+        likes: Number.isFinite(post.likes) ? post.likes : 0,
+        liked: Boolean(post.liked),
+        replies: Array.isArray(post.replies)
+          ? post.replies.filter(
+              (reply) =>
+                reply &&
+                typeof reply.text === "string" &&
+                typeof reply.name === "string"
+            )
+          : [],
+      }));
+      return clean.length ? clean.slice(0, MAX_POSTS) : seedPosts();
+    } catch (error) {
+      return seedPosts();
+    }
+  }
+
+  let posts = loadPosts();
+  let currentFilter = "all";
+  let currentSort = "recent";
+
+  function savePosts() {
+    try {
+      window.localStorage.setItem(
+        STORAGE_KEY,
+        JSON.stringify(posts.slice(0, MAX_POSTS))
+      );
+    } catch (error) {
+      /* Sin almacenamiento: el foro funciona solo durante la sesión. */
+    }
+  }
+
+  /* ---------- Utilidades ---------- */
+  function initials(name) {
+    return (
+      name
+        .trim()
+        .split(/\s+/)
+        .slice(0, 2)
+        .map((word) => word.charAt(0))
+        .join("")
+        .toUpperCase() || "?"
+    );
+  }
+
+  function avatarClass(name) {
+    let hash = 0;
+    for (let i = 0; i < name.length; i += 1) {
+      hash = (hash + name.charCodeAt(i)) % 4;
+    }
+    return hash === 0 ? "" : `avatar--alt-${hash}`;
+  }
+
+  function relativeTime(timestamp) {
+    const diff = Math.max(0, Date.now() - timestamp);
+    const minutes = Math.floor(diff / 60000);
+    if (minutes < 1) return "hace un momento";
+    if (minutes < 60) return `hace ${minutes} min`;
+    const hours = Math.floor(minutes / 60);
+    if (hours < 24) return `hace ${hours} h`;
+    const days = Math.floor(hours / 24);
+    if (days < 7) return `hace ${days} d`;
+    try {
+      return new Intl.DateTimeFormat("es", {
+        day: "2-digit",
+        month: "short",
+        year: "numeric",
+      }).format(new Date(timestamp));
+    } catch (error) {
+      return "";
+    }
+  }
+
+  function setFeedback(message, isError = false) {
+    if (!feedback) return;
+    feedback.textContent = message;
+    feedback.classList.toggle("is-error", isError);
+  }
+
+  /* ---------- Render ---------- */
+  function getVisiblePosts() {
+    let list =
+      currentFilter === "all"
+        ? [...posts]
+        : posts.filter((post) => post.category === currentFilter);
+
+    list.sort((a, b) =>
+      currentSort === "popular"
+        ? b.likes - a.likes || b.createdAt - a.createdAt
+        : b.createdAt - a.createdAt
+    );
+    return list;
+  }
+
+  function buildPost(post) {
+    const article = document.createElement("article");
+    article.className = "post";
+    article.dataset.postId = post.id;
+
+    /* Cabecera */
+    const head = document.createElement("div");
+    head.className = "post-head";
+
+    const avatar = document.createElement("span");
+    avatar.className = `avatar ${avatarClass(post.name)}`.trim();
+    avatar.setAttribute("aria-hidden", "true");
+    avatar.textContent = initials(post.name);
+
+    const meta = document.createElement("div");
+    meta.className = "post-meta";
+    const name = document.createElement("strong");
+    name.textContent = post.name;
+    const time = document.createElement("small");
+    time.textContent = `${relativeTime(post.createdAt)} · ${
+      post.replies.length
+    } ${post.replies.length === 1 ? "respuesta" : "respuestas"}`;
+    meta.appendChild(name);
+    meta.appendChild(time);
+
+    const tag = document.createElement("span");
+    tag.className = `tag ${TAG_CLASS[post.category] || "tag--teal"}`;
+    tag.textContent = post.category;
+
+    head.appendChild(avatar);
+    head.appendChild(meta);
+    head.appendChild(tag);
+
+    /* Texto */
+    const text = document.createElement("p");
+    text.className = "post-text";
+    text.textContent = post.text;
+
+    /* Acciones */
+    const actions = document.createElement("div");
+    actions.className = "post-actions";
+
+    const likeBtn = document.createElement("button");
+    likeBtn.type = "button";
+    likeBtn.className = `action-btn${post.liked ? " is-liked" : ""}`;
+    likeBtn.dataset.like = post.id;
+    likeBtn.setAttribute("aria-pressed", String(post.liked));
+    likeBtn.setAttribute(
+      "aria-label",
+      `${post.liked ? "Quitar me gusta" : "Dar me gusta"} a la publicación de ${
+        post.name
+      }`
+    );
+    likeBtn.innerHTML =
+      '<svg class="icon" aria-hidden="true"><use href="#i-heart"></use></svg>';
+    likeBtn.appendChild(
+      document.createTextNode(` ${post.likes} me gusta`)
+    );
+
+    const replyBtn = document.createElement("button");
+    replyBtn.type = "button";
+    replyBtn.className = "action-btn";
+    replyBtn.dataset.replyToggle = post.id;
+    replyBtn.setAttribute("aria-expanded", "false");
+    replyBtn.setAttribute(
+      "aria-controls",
+      `reply-form-${post.id.replace(/[^a-zA-Z0-9_-]/g, "")}`
+    );
+    replyBtn.innerHTML =
+      '<svg class="icon" aria-hidden="true"><use href="#i-chat"></use></svg>';
+    replyBtn.appendChild(
+      document.createTextNode(
+        ` Responder${post.replies.length ? ` (${post.replies.length})` : ""}`
+      )
+    );
+
+    actions.appendChild(likeBtn);
+    actions.appendChild(replyBtn);
+
+    article.appendChild(head);
+    article.appendChild(text);
+    article.appendChild(actions);
+
+    /* Respuestas */
+    if (post.replies.length) {
+      const replies = document.createElement("div");
+      replies.className = "replies";
+      post.replies.forEach((reply) => {
+        const item = document.createElement("div");
+        item.className = "reply";
+
+        const replyHead = document.createElement("div");
+        replyHead.className = "reply-head";
+        const replyName = document.createElement("strong");
+        replyName.textContent = reply.name;
+        const replyTime = document.createElement("small");
+        replyTime.textContent = relativeTime(reply.createdAt);
+        replyHead.appendChild(replyName);
+        replyHead.appendChild(replyTime);
+
+        const replyText = document.createElement("p");
+        replyText.textContent = reply.text;
+
+        item.appendChild(replyHead);
+        item.appendChild(replyText);
+        replies.appendChild(item);
+      });
+      article.appendChild(replies);
+    }
+
+    /* Formulario de respuesta */
+    const replyForm = document.createElement("form");
+    replyForm.className = "reply-form";
+    replyForm.hidden = true;
+    replyForm.id = `reply-form-${post.id.replace(/[^a-zA-Z0-9_-]/g, "")}`;
+    replyForm.dataset.replyForm = post.id;
+    replyForm.innerHTML = `
+      <input type="text" name="replyName" maxlength="30" placeholder="Tu nombre" aria-label="Tu nombre para responder" required>
+      <textarea name="replyText" rows="1" maxlength="300" placeholder="Escribe tu respuesta…" aria-label="Tu respuesta" required></textarea>
+      <button type="submit">Responder</button>
+    `;
+
+    article.appendChild(replyForm);
+    return article;
+  }
+
+  function renderPosts() {
+    const visible = getVisiblePosts();
+    postsEl.textContent = "";
+
+    if (!visible.length) {
+      const empty = document.createElement("p");
+      empty.className = "forum-empty";
+      empty.textContent =
+        "No hay publicaciones en esta categoría todavía. ¡Sé la primera persona en participar!";
+      postsEl.appendChild(empty);
+      return;
+    }
+
+    visible.forEach((post) => postsEl.appendChild(buildPost(post)));
+  }
+
+  /* ---------- Acciones ---------- */
+  postsEl.addEventListener("click", (event) => {
+    const likeBtn = event.target.closest("[data-like]");
+    if (likeBtn) {
+      const post = posts.find((item) => item.id === likeBtn.dataset.like);
+      if (!post) return;
+      post.liked = !post.liked;
+      post.likes = Math.max(0, post.likes + (post.liked ? 1 : -1));
+      savePosts();
+      renderPosts();
+      return;
+    }
+
+    const replyBtn = event.target.closest("[data-reply-toggle]");
+    if (replyBtn) {
+      const article = replyBtn.closest(".post");
+      const replyForm = article?.querySelector(".reply-form");
+      if (!replyForm) return;
+      const willOpen = replyForm.hidden;
+      replyForm.hidden = !willOpen;
+      replyBtn.setAttribute("aria-expanded", String(willOpen));
+      if (willOpen) {
+        replyForm.querySelector('input[name="replyName"]')?.focus();
+      }
+    }
+  });
+
+  postsEl.addEventListener("submit", (event) => {
+    const replyForm = event.target.closest("[data-reply-form]");
+    if (!replyForm) return;
+    event.preventDefault();
+
+    const post = posts.find((item) => item.id === replyForm.dataset.replyForm);
+    if (!post) return;
+
+    const nameField = replyForm.querySelector('input[name="replyName"]');
+    const textField = replyForm.querySelector('textarea[name="replyText"]');
+    const name = (nameField?.value || "").trim();
+    const text = (textField?.value || "").trim();
+
+    if (name.length < 2) {
+      if (window.MedicinaUI?.showToast) {
+        window.MedicinaUI.showToast("Escribe tu nombre para responder.");
+      }
+      nameField?.focus();
+      return;
+    }
+    if (text.length < 3) {
+      if (window.MedicinaUI?.showToast) {
+        window.MedicinaUI.showToast("La respuesta es demasiado corta.");
+      }
+      textField?.focus();
+      return;
+    }
+
+    post.replies.push({
+      id: uid(),
+      name,
+      text,
+      createdAt: Date.now(),
+    });
+    savePosts();
+    renderPosts();
+    if (window.MedicinaUI?.showToast) {
+      window.MedicinaUI.showToast("Respuesta publicada.");
+    }
+  });
+
+  /* ---------- Composer ---------- */
+  if (messageInput && counter) {
+    messageInput.addEventListener("input", () => {
+      counter.textContent = String(messageInput.value.length);
+    });
+  }
+
+  form.addEventListener("submit", (event) => {
+    event.preventDefault();
+    setFeedback("");
+
+    const name = (nameInput?.value || "").trim();
+    const category = categorySelect?.value || "Prevención en casa";
+    const text = (messageInput?.value || "").trim();
+
+    if (name.length < 2) {
+      setFeedback("Escribe tu nombre (mínimo 2 caracteres).", true);
+      nameInput?.focus();
+      return;
+    }
+    if (text.length < 5) {
+      setFeedback("El mensaje debe tener al menos 5 caracteres.", true);
+      messageInput?.focus();
+      return;
+    }
+
+    posts.unshift({
+      id: uid(),
+      name,
+      category,
+      text,
+      createdAt: Date.now(),
+      likes: 0,
+      liked: false,
+      replies: [],
+    });
+    posts = posts.slice(0, MAX_POSTS);
+    savePosts();
+
+    form.reset();
+    if (counter) counter.textContent = "0";
+
+    // Mostrar siempre la publicación recién creada
+    currentFilter = "all";
+    currentSort = "recent";
+    if (sortSelect) sortSelect.value = "recent";
+    filterButtons.forEach((btn) =>
+      btn.classList.toggle("is-active", btn.dataset.forumFilter === "all")
+    );
+
+    renderPosts();
+    setFeedback("¡Publicación creada con éxito!");
+    if (window.MedicinaUI?.showToast) {
+      window.MedicinaUI.showToast("Tu publicación se agregó al foro.");
+    }
+  });
+
+  /* ---------- Filtros y orden ---------- */
+  filterButtons.forEach((button) => {
+    button.addEventListener("click", () => {
+      currentFilter = button.dataset.forumFilter;
+      filterButtons.forEach((btn) =>
+        btn.classList.toggle("is-active", btn === button)
+      );
+      renderPosts();
+    });
+  });
+
+  if (sortSelect) {
+    sortSelect.addEventListener("change", () => {
+      currentSort = sortSelect.value === "popular" ? "popular" : "recent";
+      renderPosts();
+    });
+  }
+
+  /* ---------- Inicio ---------- */
+  savePosts();
+  renderPosts();
+})();
+
+  </script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+DOCUMENTOS PDF DEL PROYECTO: DENGUE EN PIURA
+============================================
+
+Archivos:
+- guia-prevencion-dengue.pdf    (3 páginas)
+- signos-alarma-dengue.pdf      (2 páginas)
+- agua-segura-criaderos.pdf     (2 páginas)
+
+Son resúmenes académicos originales elaborados por el equipo a partir de
+fuentes oficiales. No son publicaciones oficiales de la OPS/OMS, los CDC ni el
+MINSA.
+
+Fuentes principales:
+- OPS/OMS. Dengue. https://www.paho.org/es/temas/dengue
+- OPS/OMS. Guía de mensajes clave para la prevención.
+  https://www.paho.org/es/documentos/guia-mensajes-clave-destinados-individuos-familias-comunidad-sobre-acciones-preventivas
+- CDC. Dengue: prevención.
+  https://www.cdc.gov/dengue/es/prevention/como-prevenir-el-dengue.html
+- CDC Perú / MINSA. Sala situacional de dengue.
+  https://www.dge.gob.pe/sala-situacional-dengue
+
+Créditos completos: ../CREDITOS.md
