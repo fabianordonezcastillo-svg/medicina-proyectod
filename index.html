@@ -2288,6 +2288,73 @@ audio::-webkit-media-controls-panel {
   color: rgba(255, 255, 255, 0.45);
 }
 
+/* ---------- 15.1 Integrantes ---------- */
+.footer-team {
+  margin-top: 46px;
+  padding-top: 32px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.footer-team-title {
+  margin-bottom: 16px;
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+  color: #7fcdd2;
+}
+
+.footer-team-note {
+  font-size: 0.86rem;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(238px, 1fr));
+  gap: 12px;
+  list-style: none;
+}
+
+.team-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 14px;
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.04);
+  transition: background 0.25s ease, border-color 0.25s ease;
+}
+
+.team-card:hover {
+  background: rgba(255, 255, 255, 0.08);
+  border-color: rgba(127, 205, 210, 0.45);
+}
+
+.team-badge {
+  display: grid;
+  place-items: center;
+  flex: 0 0 auto;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: rgba(127, 205, 210, 0.16);
+  color: #7fcdd2;
+  font-family: var(--font-head);
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.03em;
+}
+
+.team-name {
+  font-size: 0.86rem;
+  font-weight: 600;
+  line-height: 1.35;
+  color: #fff;
+}
+
 .footer-bottom {
   display: flex;
   justify-content: space-between;
@@ -3794,14 +3861,46 @@ audio::-webkit-media-controls-panel {
 
       <div class="footer-col">
         <h3>Equipo</h3>
-        <ul class="team-list">
-          <li>[Nombre del integrante 1]</li>
-          <li>[Nombre del integrante 2]</li>
-          <li>[Nombre del integrante 3]</li>
-        </ul>
+        <p class="footer-team-note">
+          Proyecto elaborado por 7 estudiantes de Medicina Humana.
+        </p>
         <p class="footer-credit">Curso: Recursos Digitales · Semana 15</p>
       </div>
     </div>
+
+    <section class="container footer-team" aria-labelledby="integrantes-title">
+      <h3 class="footer-team-title" id="integrantes-title">Integrantes</h3>
+      <ul class="team-grid">
+        <li class="team-card">
+          <span class="team-badge" aria-hidden="true">HA</span>
+          <span class="team-name">Herold Alonso Bezada Pineda</span>
+        </li>
+        <li class="team-card">
+          <span class="team-badge" aria-hidden="true">AC</span>
+          <span class="team-name">Ashley Camila Medina Rumiche</span>
+        </li>
+        <li class="team-card">
+          <span class="team-badge" aria-hidden="true">GI</span>
+          <span class="team-name">Gianfranco Imanol Moya Facuni</span>
+        </li>
+        <li class="team-card">
+          <span class="team-badge" aria-hidden="true">PM</span>
+          <span class="team-name">Poll Mateo Pastor Pinedo</span>
+        </li>
+        <li class="team-card">
+          <span class="team-badge" aria-hidden="true">MD</span>
+          <span class="team-name">María de los Ángeles Quispe Siancas</span>
+        </li>
+        <li class="team-card">
+          <span class="team-badge" aria-hidden="true">AG</span>
+          <span class="team-name">Alisson Gabriella Ramos Estrada</span>
+        </li>
+        <li class="team-card">
+          <span class="team-badge" aria-hidden="true">JS</span>
+          <span class="team-name">Jeimy Sayuri Daviana Tesén Vilela</span>
+        </li>
+      </ul>
+    </section>
 
     <div class="container footer-bottom">
       <p>© <span id="current-year">2026</span> Medicina Humana · Proyecto académico de la Unidad II.</p>
